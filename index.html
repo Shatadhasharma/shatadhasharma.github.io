@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shatadha Sharma · Portfolio</title>
-<meta name="description" content="Shatadha Sharma, brand marketer and social media strategist. Work for d'you, Penguin Random House India, RallyGully, Marketing Masala and Visa2Fly.">
+<meta name="claude:search" content="A personal portfolio website for a brand marketer and social media strategist. Visitors browse a grid of her campaign and content work, filter it by brand, switch between light and dark mode, read her experience and get in touch. Soft off-white page with grey pill navigation, a glossy pink orb and rounded image tiles, in the style of a designer's studio portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -341,11 +341,8 @@ footer{justify-content:center}
 .card.lkc:hover .lk-o{background:rgba(255,255,255,.4)}
 
 
-/* ===== penguin folders ===== */
-.card.lockc{cursor:default;height:auto;align-self:center;width:min(70vw,300px);padding:26px 24px;border-radius:22px;display:flex;flex-direction:column;gap:8px;color:#fff;background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,.08));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),0 30px 50px -28px rgba(60,20,40,.5)}
-.card.lockc svg{width:34px;height:34px;opacity:.9}
-.card.lockc .lk-n{font-size:14px;line-height:1.4;opacity:.85}
-.card.fold,.card.bk{cursor:pointer;text-align:left;color:#2a1b23}
+/* ===== penguin folders + catalogue cards ===== */
+.card.fold,.card.cat,.card.bk{cursor:pointer;text-align:left;color:#2a1b23}
 .pf{--f1:#ffd6df;--f2:#f6b3c4;position:relative;display:block;width:100%;aspect-ratio:5/4.6}
 .pf .pb{position:absolute;left:0;right:0;top:22%;bottom:0;border-radius:6px 16px 16px 16px;background:var(--f2)}
 .pf .pb::before{content:"";position:absolute;left:0;top:-7%;width:38%;height:12%;border-radius:10px 14px 0 0;background:var(--f2)}
@@ -357,7 +354,7 @@ footer{justify-content:center}
 .pf .pfr{position:absolute;left:0;right:0;top:40%;bottom:0;border-radius:14px;background:var(--f1);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 18px 30px -20px rgba(60,20,40,.35);transform-origin:bottom;transition:transform .6s cubic-bezier(.2,.85,.25,1)}
 a:hover>.pf .pk,button:hover>.pf .pk{transform:translateY(-16px)}
 a:hover>.pf .pfr,button:hover>.pf .pfr{transform:perspective(700px) rotateX(-10deg)}
-.pf-pink{--f1:#ffd6df;--f2:#f4a9bc}.pf-peach{--f1:#f8cf92;--f2:#f39a3a}.pf-lilac{--f1:#efb8f2;--f2:#d97ee0}.pf-sky{--f1:#b6e2f6;--f2:#6ab7dc}.pf-butter{--f1:#f6dc8e;--f2:#f0b83a}
+.pf-pink{--f1:#ffd6df;--f2:#f4a9bc}.pf-sage{--f1:#8fb5a4;--f2:#5f8e7b}.pf-peach{--f1:#f8cf92;--f2:#f39a3a}.pf-lilac{--f1:#efb8f2;--f2:#d97ee0}.pf-sky{--f1:#b6e2f6;--f2:#6ab7dc}.pf-butter{--f1:#f6dc8e;--f2:#f0b83a}
 .pfl{display:block;text-align:center;margin-top:12px;font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.2vw,28px);line-height:1.05}
 .pfc{display:block;text-align:center;font-size:12px;opacity:.7;margin-top:4px}
 .card.fold{height:auto;width:min(74vw,380px);background:none;box-shadow:none;overflow:visible;cursor:pointer;color:inherit;padding:0}
@@ -365,6 +362,18 @@ a:hover>.pf .pfr,button:hover>.pf .pfr{transform:perspective(700px) rotateX(-10d
 .cases a{display:block;color:var(--ink);text-decoration:none}
 .cases h3{grid-column:1/-1;margin:0 0 4px;font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,40px)}
 @media(max-width:760px){.cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card.cat{height:auto;width:min(62vw,260px);background:#fff;border-radius:6px;padding:16px 16px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 30px 50px -26px rgba(60,20,10,.55)}
+.cat .cn{font-weight:700;font-size:15px;letter-spacing:.02em;padding-bottom:6px;border-bottom:2px solid #2a1b23;width:fit-content}
+.cat .ci{display:block;aspect-ratio:4/5;background:#eee7e2;border-radius:2px;overflow:hidden}
+.cat .ci>*{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.85,.25,1)}
+.card.cat:hover .ci>*{transform:scale(1.05)}
+.cat b{font-weight:700;font-size:16px;line-height:1.2}
+.cat em{font-style:normal;font-size:12px;color:#86677a;margin-top:-6px;line-height:1.35}
+.tl{display:grid!important;place-items:center;color:#fff}
+.tl svg{width:46%;height:auto;filter:drop-shadow(0 0 12px rgba(255,255,255,.5))}
+.tl.b-fc{background:radial-gradient(90% 60% at 30% 10%,#7fe0a8,transparent 60%),linear-gradient(165deg,#1f9a69,#0f5a45)}
+.tl.b-et{background:radial-gradient(90% 60% at 30% 10%,#ff9ac4,transparent 60%),linear-gradient(165deg,#e3428c,#8e1f5c)}
+.tl.b-wnd{background:linear-gradient(165deg,#f6a21c,#d4620f)}.tl.b-rg{background:linear-gradient(165deg,#3a8ee6,#2546a8)}.tl.b-ttbc{background:linear-gradient(165deg,#f0662f,#b8331f)}
 .card.bk{height:auto;align-self:center;width:auto;padding:14px 20px;border-radius:999px;background:rgba(255,255,255,.85);display:flex;gap:8px;align-items:center;font-size:14px;cursor:pointer}
 
 /* ===== mobile menu ===== */
@@ -384,6 +393,61 @@ a:hover>.pf .pfr,button:hover>.pf .pfr{transform:perspective(700px) rotateX(-10d
  .mrow{display:flex;gap:8px;padding:8px 6px 4px;border-top:1px solid var(--line);margin-top:6px}
  .mrow a{flex:1;text-align:center;padding:12px;border-radius:999px;background:var(--pill);color:var(--ink);text-decoration:none;font-size:15px}
 }
+/* ===== campaign playbooks ===== */
+.books{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,28px);max-width:1240px;margin:0 auto;padding:18px 4px 8px;perspective:1400px}
+.book{position:relative;aspect-ratio:3/4.3;border-radius:4px 14px 14px 4px;cursor:pointer;text-align:left;padding:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.85,.25,1),box-shadow .7s;box-shadow:0 26px 40px -26px rgba(80,20,50,.55),0 2px 0 rgba(0,0,0,.04)}
+.book:hover,.book:focus-visible{transform:translateY(-10px) rotateY(-14deg);box-shadow:18px 34px 46px -26px rgba(80,20,50,.55)}
+.book:focus-visible{outline:2px solid var(--pink);outline-offset:6px}
+.book .cv{position:absolute;inset:0;border-radius:inherit;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,2vw,26px) clamp(16px,1.8vw,22px) clamp(16px,1.8vw,22px) clamp(22px,2.2vw,30px);background:radial-gradient(120% 70% at 20% 0%,var(--c1),transparent 60%),radial-gradient(90% 60% at 100% 100%,var(--c3),transparent 70%),linear-gradient(165deg,var(--c2),var(--c3));color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),inset 0 1px 0 rgba(255,255,255,.6)}
+.book .cv::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:linear-gradient(90deg,rgba(0,0,0,.22),rgba(255,255,255,.22) 60%,rgba(0,0,0,.05));z-index:2}
+.book .cv::after{content:"";position:absolute;inset:-20%;z-index:2;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.34) 48%,rgba(255,255,255,.08) 53%,transparent 62%);transform:translateX(-70%);transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.book:hover .cv::after{transform:translateX(70%)}
+.book .pg{position:absolute;top:5px;bottom:5px;right:-7px;width:8px;border-radius:0 6px 6px 0;background:repeating-linear-gradient(180deg,#fff 0 2px,#efe6ea 2px 3px);box-shadow:inset 2px 0 3px rgba(0,0,0,.08);transform:translateZ(-1px)}
+.book .ic{position:relative;z-index:3;width:44%;align-self:center;margin-top:16%;filter:drop-shadow(0 0 14px rgba(255,255,255,.55));transition:transform 1s cubic-bezier(.34,1.4,.64,1)}
+.book:hover .ic{transform:translateY(-6px) scale(1.06)}
+.book .ic::before{content:"";position:absolute;inset:-35%;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.32),transparent 65%)}
+.book .ic svg{width:100%;height:auto;display:block}
+.book .bt{position:relative;z-index:3;display:block;font-family:var(--serif);font-size:clamp(24px,2.2vw,34px);line-height:.98;letter-spacing:-.01em;padding-right:36px;text-shadow:0 1px 14px rgba(0,0,0,.18);text-wrap:balance}
+.book .img{position:absolute;inset:0;background-size:cover;background-position:center}
+.book .tap{position:absolute;right:14px;bottom:16px;z-index:3;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);font-size:14px;transition:transform .4s}
+.book:hover .tap{transform:rotate(45deg)}
+.book{box-shadow:0 30px 50px -30px rgba(80,20,50,.6),0 2px 0 rgba(0,0,0,.04)}
+.b-ttbc{--c1:#ffb36b;--c2:#f0662f;--c3:#b8331f}
+.b-fc{--c1:#7fe0a8;--c2:#1f9a69;--c3:#0f5a45}
+.b-wnd{--c1:#ffe07a;--c2:#f6a21c;--c3:#d4620f}
+.b-et{--c1:#ff9ac4;--c2:#e3428c;--c3:#8e1f5c}
+.b-rg{--c1:#8fd3ff;--c2:#3a8ee6;--c3:#2546a8}
+@media(max-width:900px){.books{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(46vw,230px);overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:18px 20px 14px;scrollbar-width:none}.books::-webkit-scrollbar{display:none}.book{scroll-snap-align:center}}
+/* plan sheet */
+.plan{position:fixed;inset:0;z-index:80;display:flex;align-items:flex-end;justify-content:center;background:rgba(60,20,40,0);visibility:hidden;transition:background .5s,visibility 0s .5s}
+.plan.on{visibility:visible;background:rgba(60,20,40,.28);transition:background .5s}
+.sheet{position:relative;width:min(980px,100%);max-height:min(88vh,860px);overflow:auto;background:#fffafc;border-radius:28px 28px 0 0;box-shadow:0 -30px 80px -30px rgba(80,20,50,.45);transform:translateY(100%);transition:transform .7s cubic-bezier(.2,.9,.25,1);padding:clamp(22px,4vw,48px);overscroll-behavior:contain}
+.plan.on .sheet{transform:none}
+@media(min-width:761px){.plan{align-items:center;padding:24px}.sheet{border-radius:28px;transform:translateY(40px) scale(.96);opacity:0;transition:transform .7s cubic-bezier(.2,.9,.25,1),opacity .4s}.plan.on .sheet{opacity:1}}
+.pclose{position:sticky;top:0;float:right;width:42px;height:42px;border-radius:50%;background:var(--pill);font-size:22px;color:var(--ink);z-index:2}
+.pclose:hover{background:var(--pill-h)}
+.ph{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:end;margin-bottom:26px}
+.ph .mini{width:clamp(80px,12vw,120px);aspect-ratio:3/4.3;border-radius:3px 10px 10px 3px;position:relative;box-shadow:0 18px 30px -18px rgba(80,20,50,.6);overflow:hidden}
+.ph .mini .cv{position:absolute;inset:0;padding:10px;background:linear-gradient(165deg,var(--c2),var(--c3));color:#fff}
+.ph .mini .cv .ic{width:60%;margin:22% auto 0;display:block}
+.ph .k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--pink);margin:0 0 6px}
+.ph h3{font-family:var(--serif);font-weight:400;font-size:clamp(36px,5vw,60px);line-height:.95;margin:0;letter-spacing:-.01em}
+.ph .by{color:var(--soft);margin:8px 0 0;font-size:14.5px}
+.tag{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin:0 0 24px;color:var(--ink);border-left:3px solid var(--pink);padding-left:16px}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pcell{background:#fff;border-radius:18px;padding:18px 20px;box-shadow:0 1px 0 rgba(227,66,140,.08),0 14px 30px -24px rgba(80,20,50,.35)}
+.pcell.w{grid-column:1/-1}
+.pcell h4{margin:0 0 10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:500}
+.pcell ul{margin:0;padding-left:18px;color:var(--soft);font-size:14.5px;line-height:1.5}
+.pcell li{margin:4px 0}
+.pcell li b{color:var(--ink);font-weight:600}
+.phase{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:ph}
+.phase div{position:relative;padding:14px 14px 12px;border-radius:14px;background:var(--blush);font-size:13.5px;line-height:1.45;color:var(--soft)}
+.phase div b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;color:var(--ink);margin-bottom:4px}
+.pres{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
+.pres span{background:var(--blush);color:var(--pink);border-radius:999px;padding:7px 14px;font-size:13px}
+@media(max-width:760px){.pgrid{grid-template-columns:minmax(0,1fr)}.phase{grid-template-columns:repeat(2,minmax(0,1fr))}.ph{grid-template-columns:minmax(0,1fr)}.ph .mini{display:none}}
+@media(prefers-reduced-motion:reduce){.book,.sheet,.plan{transition:none!important}}
 /* highlight cards */
 .reel.note .nt{aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:22px 20px;color:#fff;background:radial-gradient(120% 70% at 20% 0%,#ff9ac4,transparent 60%),linear-gradient(165deg,#e3428c,#8e1f5c);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
 .reel.note .nt .k{font-size:12px;letter-spacing:.04em;text-transform:uppercase;opacity:.9}
@@ -524,6 +588,7 @@ footer.away>*{pointer-events:none}
   <div class="shd"><span class="sno"></span><div><h3></h3><p class="srole"></p></div><div class="ss"></div><button class="sclose" type="button" aria-label="Close">&times;</button></div>
   <div class="strip"></div>
 </div>
+<div class="plan" id="plan" role="dialog" aria-modal="true" aria-label="Campaign plan" aria-hidden="true"><div class="sheet"><button class="pclose" type="button" aria-label="Close">&times;</button><div class="pbody"></div></div></div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Post"><figure><img src="" alt=""><figcaption></figcaption></figure></div>
 
 <script>
@@ -560,7 +625,7 @@ const shots=[
  {img:"indu-story.jpg",t:"Indu Ice Cream",d:"Reshared the first Desi Disruptors episode"}
 ];
 const exp=[
- ["Oct 2026 to now","Social Media Intern","d'you skincare &amp; d'you colour",["Handles social for d'you skincare (104K followers) and worked on 2 product launches.","Part of the 3-person team behind d'you's first makeup launch; grew the invite-only \u201cd'you want in\u201d account from 0 to 5K organic followers in 20 days at a 50% engagement rate, with 1,900+ early-access sign-ups.","Led launch content for the Liminal Face Stick and Hush; the launch reel drew 2,889 engagements, the brand's highest on an organic post to date.","Wrote and cut a birthday-sale sketch video solo, d'you tea's top post that week; produced employee-generated and shoot content as d'you tea passed 250K+ views.","Tracks weekly reach, engagement and follower growth across 5 brand accounts."]],
+ ["Oct 2026 to now","Social Media Intern","d'you skincare & d'you colour",["Handles social for d'you skincare (104K followers) and worked on 2 product launches.","Part of the 3-person team behind d'you's first makeup launch; grew the invite-only \u201cd'you want in\u201d account from 0 to 5K organic followers in 20 days at a 50% engagement rate, with 1,900+ early-access sign-ups.","Led launch content for the Liminal Face Stick and Hush; the launch reel drew 2,889 engagements, the brand's highest on an organic post to date.","Wrote and cut a birthday-sale sketch video solo, d'you tea's top post that week; produced employee-generated and shoot content as d'you tea passed 250K+ views.","Tracks weekly reach, engagement and follower growth across 5 brand accounts."]],
  ["Jun to Sep 2026","Children's Marketing Intern","Penguin Random House India, Gurugram",["Planned go-to-market for 10+ children's titles, aligning editorial, design and authors on shared launch timelines.","Ran influencer strategy for TTBC, a 4-title national campaign for young readers that delivered 200K+ combined views.","Built author and partner collaborations for integrated campaigns, and managed launch creative production."]],
  ["Mar to Jun 2026","Marketing Intern","RallyGully, New Delhi",["The only person on marketing at 21, owning every funnel, channel and vertical while the brand was scaling.","Ran marketing across Delhi, Gurgaon, Noida, Pune and Jaipur and all four business lines.","Managed 10 Instagram pages; handled creatives, copy, creator outreach, brand tie-ups and paid ads."]],
  ["Aug 2025 to now","Co-founder","Marketing Masala, Instagram & LinkedIn",["Started a page on marketing insights and Indian brand case studies; 45K views in month one.","Landed barter collaborations with Hibiscus Monkey and d'you."]],
@@ -588,7 +653,15 @@ const brandsData=[
   {note:1,alt:1,k:"Written and executed solo",t:"The birthday sale sketch",d:"Script to final cut, on my own. d'you tea's top post that week: 2.6K reach, 232 engagements.",c:"Birthday sale, d'you tea"},
   {img:"dy-4days.jpg",t:"Four days after launch",d:"Nov 22, 2026",num:"85.7K views",u:IG+"reel/DgEoltghOiy/"},
   {img:"dy-launch.jpg",t:"Launch reel: meet the Liminal Face Stick",d:"Nov 18, 2026",num:"72.2K views",u:IG+"reel/Df6ikNGBk0S/"},
-  {img:"dy-canvas.jpg",t:"Your face is the canvas",d:"Nov 23, 2026",num:"35.1K views",u:IG+"reel/DgHQCW7BIG4/"}]},
+  {img:"dy-canvas.jpg",t:"Your face is the canvas",d:"Nov 23, 2026",num:"35.1K views",u:IG+"reel/DgHQCW7BIG4/"},
+  {img:"dy-bdaysketch.jpg",t:"Birthday sale sketch: written and executed solo",d:"d'you tea · Oct 27, 2026",num:"2.6K reach",u:IG+"reel/DfAAmPRTD9B/"},
+  {img:"dy-cooking.jpg",t:"Launch teaser: what we've been cooking",d:"d'you colour · Nov 11, 2026",u:IG+"reel/DfoiFpphU_a/"},
+  {img:"dy-feels.jpg",t:"Launch teaser: all the feels of LFS",d:"d'you colour · Nov 17, 2026",u:IG+"reel/Df1315_BCmH/"},
+  {img:"dy-roundtable.jpg",t:"Shade-matching roundtable with team d'you",d:"d'you colour · Nov 20, 2026",u:IG+"reel/Df9eGwkh739/"},
+  {img:"dy-shamika.jpg",t:"Creator collab: LFS chit-chat with Shamika",d:"@shamika_h · Dec 2, 2026",u:IG+"reel/Dgcr8VBp7rU/"},
+  {img:"dy-shadetwin.jpg",t:"Spot your shade twin",d:"d'you colour · Dec 3, 2026",u:IG+"p/DgfT5rcnQof/"},
+  {img:"dy-puzzle.jpg",t:"Launch-week puzzle teaser",d:"d'you · Dec 8, 2026",u:IG+"reel/DgruZ7MB0WU/"},
+  {img:"dy-defrost.jpg",t:"Defrosting the newest pm routine drop",d:"d'you · Dec 8, 2026",u:IG+"p/Dgt9M4Ik8bp/"}]},
  {n:"RallyGully",role:"Marketing Intern",when:"Mar to Jun 2026",what:"Ran marketing across 5 cities and 10 Instagram pages: venue launches, tournaments, carnivals and community mornings, with creatives, copy, creator outreach and paid ads.",stats:["Top reels 50K to 67K views","500+ at the Commons launch"],u:IG+"rallygully/",items:[
   {img:"rg-commons.jpg",t:"Welcome to Commons, Noida",d:"May 13, 2026",num:"67.2K views",u:IG+"reel/DYSZyzPTUzu/"},
   {img:"rg-bubble.jpg",t:"Soap football night at Commons, with a partner",d:"Jun 2, 2026",num:"60.8K views",u:IG+"reel/DZE_604OzTQ/"},
@@ -616,7 +689,7 @@ const PL=[
    ...BI("d'you")],
   art:`<div class="art a-dy"><div class="phero"><div class="wm"><img src="img/logo-dyou.png" alt=""></div><div class="prod"></div></div></div>`},
  {id:'prh',no:'02',n:'Penguin Random House',sb:"Children's Marketing",w:'Jun to Sep 2026',role:"Children's Marketing, Puffin and Duckbill",st:['10+ titles taken to market','TTBC campaign, 200K+ views'],logo:'logo-penguin.png',
-  items:[{fd:1,t:'Creatives for book launches',kids:[['prh-ttbc','#TurnTheBharatChapter collection'],['prh-sm-bday','Happy Birthday, Sudha Murty'],['prh-sm-session','Sudha Murty school session, Gurugram'],['prh-bbh','An evening with Sudha Murty, Bengaluru'],['prh-chilli','How the Chilli Became Hot'],['prh-onam','Onam giveaway with Mahabelly'],['prh-rjrini','On Air with RJ Rini at Crossword'],['prh-uma','Uma Kapoor vs the Universe talk'],['prh-hookbook','Meet the Hook Book creators'],['prh-stateleague','The State League, release day']].map(([i,t])=>({i:i+'.jpg',t}))},{lock:1}],
+  items:[{fd:1,t:'Creatives for book launches',kids:[['prh-ttbc','#TurnTheBharatChapter collection'],['prh-sm-bday','Happy Birthday, Sudha Murty'],['prh-sm-session','Sudha Murty school session, Gurugram'],['prh-bbh','An evening with Sudha Murty, Bengaluru'],['prh-chilli','How the Chilli Became Hot'],['prh-onam','Onam giveaway with Mahabelly'],['prh-rjrini','On Air with RJ Rini at Crossword'],['prh-uma','Uma Kapoor vs the Universe talk'],['prh-hookbook','Meet the Hook Book creators'],['prh-stateleague','The State League, release day']].map(([i,t])=>({i:i+'.jpg',t}))},{fd:2,t:'Launch plans'}],
   art:`<div class="art a-prh"><span class="band t"></span><span class="band b"></span><div class="phero"><div class="lgw"><img class="lg" src="img/logo-penguin.png" alt=""></div></div></div>`},
  {id:'rg',no:'03',n:'RallyGully',sb:'Marketing',w:'Mar to Jun 2026',role:'The only person on marketing at 21, while the brand scaled',st:['Top reels 50K to 67K views','500+ at the Commons launch'],logo:'logo-rallygully.png',
   items:BI('RallyGully'),
@@ -645,10 +718,12 @@ const clipFull=()=>{['--ct','--cl','--cr','--cb'].forEach(v=>stage.style.setProp
 const sv=(i,n)=>`--r:${(((i*37)%7)-3)*.9}deg;--d:${(.32+i*.06).toFixed(2)}s;--fx:${(n/2-i)*30}px`;
 function drawStrip(items,back){
  cur.view=items;const n=items.length+(back?1:0);
+ const P=window.PLX||{PLANS:[],tile:()=>''};
  strip.innerHTML=(back?`<button class="card bk" type="button" style="${sv(0,n)}"><span>&larr;</span>Folders</button>`:'')+items.map((it,j)=>{const i=j+(back?1:0),s=sv(i,n);
-  if(it.lock)return `<div class="card lockc" style="${s}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span class="lk-k">Penguin Random House India</span><span class="lk-t">Launch work</span><span class="lk-n">Details under NDA, happy to walk through in an interview.</span></div>`;
-  if(it.fd){const pk=it.kids.slice(0,3).map(k=>`<img src="img/${esc(k.i)}" alt="">`).join('');
-   return `<button class="card fold" type="button" data-f="${j}" style="${s}"><span class="pf pf-pink"><span class="pb"></span><span class="pk">${pk}</span><span class="pfr"></span></span><span class="pfl">${esc(it.t)}</span><span class="pfc">${it.kids.length} creatives</span></button>`}
+  if(it.fd){const pk=it.fd===1?it.kids.slice(0,3).map(k=>`<img src="img/${esc(k.i)}" alt="">`).join(''):P.PLANS.slice(0,3).map(b=>P.tile(b)).join('');
+   const c=it.fd===1?it.kids.length+' creatives':P.PLANS.length+' launch plans';
+   return `<button class="card fold" type="button" data-f="${j}" style="${s}"><span class="pf ${it.fd===1?'pf-pink':'pf-sage'}"><span class="pb"></span><span class="pk">${pk}</span><span class="pfr"></span></span><span class="pfl">${esc(it.t)}</span><span class="pfc">${c}</span></button>`}
+  if(it.pl!=null){const b=P.PLANS[it.pl];return `<button class="card cat" type="button" data-pl="${it.pl}" style="${s}"><span class="cn">${String(it.pl+1).padStart(2,'0')}</span><span class="ci">${P.tile(b)}</span><b>${esc(b.t)}</b><em>${esc(b.by)}</em></button>`}
   return it.lk?`<a class="card lkc" href="${esc(it.u)}" target="_blank" rel="noopener" style="${s}"><span class="lk-k">${esc(it.k)}</span><span class="lk-t">${esc(it.t)}</span><span class="lk-o">Open on Instagram ↗</span></a>`:`<button class="card" type="button" data-i="${j}" style="${s}" aria-label="View ${esc(it.t)}"><img src="img/${esc(it.i)}" alt="${esc(it.t)}" loading="eager"></button>`}).join('');
  strip.scrollLeft=0;
 }
@@ -678,14 +753,15 @@ stage.querySelector('.sclose').onclick=closeP;
 strip.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){strip.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});
 strip.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c||c.classList.contains('lkc'))return;
  if(c.classList.contains('bk')){drawStrip(cur.items);return}
- if(c.classList.contains('fold')){const f=cur.view[+c.dataset.f];drawStrip(f.kids,1);return}
+ if(c.classList.contains('fold')){const f=cur.view[+c.dataset.f];drawStrip(f.fd===1?f.kids:(window.PLX?window.PLX.PLANS.map((b,i)=>({pl:i})):[]),1);return}
+ if(c.classList.contains('cat')){window.PLX&&window.PLX.open(+c.dataset.pl);return}
  const it=cur.view[+c.dataset.i];
  lb.querySelector('img').src='img/'+it.i;lb.querySelector('img').alt=it.t;
  lb.querySelector('figcaption').innerHTML=`<span>${esc(it.t)}</span>${it.u?`<a href="${esc(it.u)}" target="_blank" rel="noopener">View the post ↗</a>`:''}<button type="button" class="lbx">Close</button>`;
  lb.classList.add('on');lb.querySelector('.lbx').focus({preventScroll:true})});
 const closeLb=()=>lb.classList.remove('on');
 lb.addEventListener('click',e=>{if(e.target===lb||e.target.closest('.lbx'))closeLb()});
-addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(lb.classList.contains('on'))closeLb();else closeP()});
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(document.querySelector('.plan.on'))return;if(lb.classList.contains('on'))closeLb();else closeP()});
 
 
 const rail=document.getElementById('rail');
@@ -716,6 +792,77 @@ document.getElementById('wt').onclick=copy;document.getElementById('mail').oncli
 const nav=[...document.querySelectorAll('header nav a')];
 const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;nav.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-45% 0px -50% 0px'});
 ['work','about','experience'].forEach(id=>sio.observe(document.getElementById(id)));
+}
+{
+const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const IC={
+ book:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M50 28c-10-8-24-10-38-8v54c14-2 28 0 38 8 10-8 24-10 38-8V20c-14-2-28 0-38 8z"/><path d="M50 28v54"/><circle cx="50" cy="12" r="4"/></svg>',
+ leaf:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M50 92V30"/><path d="M50 30c0-14 10-24 24-24 0 18-10 30-24 30"/><path d="M50 52c0-14-10-24-24-24 0 18 10 30 24 30"/><path d="M50 72c0-10 8-18 20-18 0 12-8 22-20 22"/><circle cx="50" cy="20" r="2.5" fill="currentColor"/></svg>',
+ glass:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><circle cx="42" cy="42" r="24"/><path d="M60 60l26 26"/><path d="M34 44c4-7 12-7 16 0M30 40l-6-6M54 40l6-6" stroke-width="2.6"/></svg>',
+ map:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M10 22l26-10 28 10 26-10v66l-26 10-28-10-26 10z"/><path d="M36 12v66M64 22v66"/><circle cx="50" cy="46" r="5" fill="currentColor"/></svg>',
+ river:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M8 40c10-8 20-8 30 0s20 8 30 0 20-8 26-4"/><path d="M8 58c10-8 20-8 30 0s20 8 30 0 20-8 26-4"/><path d="M8 76c10-8 20-8 30 0s20 8 30 0 20-8 26-4"/><path d="M58 30l10-16 10 16" stroke-linejoin="round"/></svg>'
+};
+const PLANS=[
+ {id:'ttbc',k:'National campaign',t:'Let’s Turn the Bharat Chapter',by:'Penguin Random House India, 4 titles',ic:'book',img:'prh-ttbc.jpg',
+  tag:'How well do you know the land you stand on?',
+  res:['Ran live: 200K+ combined views','4 titles, one campaign','My part: influencer strategy'],
+  cells:[
+   {h:'The idea',w:1,li:['One umbrella campaign for four non-fiction titles on India: ancient civilisations, legendary emperors, visionary minds and the rights that define us.','Framed as a chapter readers turn together, so each book reads as part of one story about the country.']},
+   {h:'What I ran',li:['The influencer strategy for the campaign, aimed at young readers across the country.']},
+   {h:'What came of it',li:['<b>200K+ combined views</b> across the creator content for young readers.']}
+  ]},
+ {id:'fc',k:'Middle-grade fantasy',t:'A Forest Calls',by:'My proposal · Shalini Srinivasan · Ages 10+',ic:'leaf',note:'A launch proposal I wrote as an intern. Partner names and internal details are left out, and the final campaign may differ.',
+  tag:'Some quests are for saving friends. Some are for saving forests. This one’s for both.',
+  res:['My proposal','Three-month campaign','School, retail and online'],
+  cells:[
+   {h:'Positioning',li:['A thrilling middle-grade fantasy that turns every local forest into a magical mystery.','A rare blend in Indian children’s fantasy: myth, mystery and school-life realism in one story.']},
+   {h:'Who it’s for',li:['Readers aged 10 and up, and fans of Indian middle-grade fantasy.','Parents, teachers, librarians and forest-school educators.','Environmental and wildlife communities.']},
+   {h:'Angles pitched to media',li:['<b>When time meets fantasy:</b> how Indian middle-grade fantasy is growing up.','<b>Raise a reader who loves a good mystery:</b> an interview angle.','<b>Build your own forest guardian:</b> an activity listicle.']},
+   {h:'Ideas that stand out',li:['A double-sided "Basavakere Survival" door hanger in place of a bookmark.','An "Explorer’s Bundle" giveaway with a kids’ brand: signed book, backpack and bookmarks.','"Forest facts vs fiction" author sessions with a wildlife education group.']},
+   {h:'How the launch rolls out',w:1,ph:[['Pre-launch','Online listings, early reviews and media outreach.'],['Launch','Author announcement, books in stores and online, copies to bloggers.'],['Engage','Reviews and interviews, creator outreach, school sessions and signings.'],['Sustain','Follow-up coverage, wrap-up and a results roundup.']]}
+  ]},
+ {id:'wnd',k:'Nature non-fiction',t:'Wild Next Door',by:'My proposal · Arefa Tehsin · Ages 9+',ic:'glass',img:'prh-wnd.jpg',note:'A launch proposal I wrote as an intern. Partner names and internal details are left out, and the final campaign may differ.',
+  tag:'Go along with Arefa Tehsin and become a nature detective.',
+  res:['My proposal','Creator book-box drop','Screen-free learning angle'],
+  cells:[
+   {h:'Positioning',li:['A playful invitation to explore the creatures quietly sharing our homes.','Real science, like multi-hearted earthworms and fish that walk on land, told with humour.','Gets kids outdoors, ready for the stings, scratches and smells.']},
+   {h:'Who it’s for',li:['Readers aged 9 and up, and fans of the author’s earlier wildlife books.','Parents looking for screen-free learning.','Forest-school educators and wildlife communities.']},
+   {h:'Angles pitched to media',li:['<b>The secret world of creatures</b> across the author’s books.','<b>Raise a conscious reader:</b> local ecosystems and early love for conservation.','<b>Mind-blowing nature facts:</b> a listicle of the book’s strangest creatures.']},
+   {h:'Creators and outreach',li:['Book boxes to bookstagrammers, plus parent and kid creators.','Emailers to school librarians, and school sessions where the author can travel.']},
+   {h:'How the launch rolls out',w:1,ph:[['Pre-launch','Online listings, early reviews and media outreach.'],['Launch','Author announcement, stores and online, media pitching, books to bloggers.'],['Engage','Reviews, interviews and the creator push.'],['Sustain','Pending coverage, wrap-up and results.']]}
+  ]},
+ {id:'et',k:'Folklore anthology · Duckbill',t:'Earth Tales',by:'My proposal · Centre for Contemporary Folklore · Ages 8+',ic:'map',note:'A launch proposal I wrote as an intern. The brand ideas name no real partners, and the final campaign may differ.',
+  tag:'One story per state. One map of India, told through folklore, wildlife and the environment.',
+  res:['My proposal','4 brand collab ideas','Built for festive gifting'],
+  cells:[
+   {h:'Positioning',li:['A folk story from every state and union territory, each drawn in that region’s folk-art style and plotted on a map.','Folklore as a lens on conservation, and a premium gift for festivals, birthdays and schools.']},
+   {h:'Angles pitched to media',li:['<b>Heritage:</b> India’s environmental folklore, revived for children.','<b>Map:</b> a book you navigate like an atlas.','<b>Craft:</b> 36 traditions, meet the illustrators.','<b>Calendar:</b> picks for Independence Day and World Environment Day.']},
+   {h:'Brand collaborations',w:1,li:['<b>Scented State Trail</b> with an Indian beauty brand whose ingredients come from specific states: a story-and-scent map in stores and a gift box.','<b>Wearable Folklore</b> with sustainable kidswear: craft corners, a patch for every child and a "Little Guardian" bundle.','<b>Earth Child</b> collectible editions with a wooden-toy brand, each pairing the book with one story’s animal.','<b>Window Seat to the Wild</b> with an airline and a wildlife magazine: activity cards themed to the destination state.']},
+   {h:'Community and bookstores',li:['A "Find your state" giveaway that costs nothing to run.','School eco-club contests to retell a local nature story.','An India-map display and a stamped "story passport" in bookstores.']},
+   {h:'Merch and success metrics',li:['Fold-out colour-in map, folk-art bookmark set, tote and a QR audio story in its regional language.','Tracks saves on state posts as a sign of gifting intent, plus sell-through in activated stores.']},
+   {h:'How the launch rolls out',w:1,ph:[['Pre-launch','Map insert, bookmarks and tote; listings; pitches to media and folk-art creators.'],['Launch','Map display and story passport go live, brand activation, creator content by state.'],['Engage','Find-your-state giveaway, eco-club contest, signings, festival pushes.'],['Sustain','Weekly read-alouds and illustrator spotlights, school programme, results roundup.']]}
+  ]},
+ {id:'rg',k:'Hook Books',t:'The Day I Crossed the Ramganga',by:'My proposal · Siddhesh Gautam · Ages 5+',ic:'river',img:'prh-hookbook.jpg',note:'A launch proposal I wrote as an intern. The final campaign may differ.',
+  tag:'“The river is wide. His courage is wider.”',
+  res:['My proposal','5 media angles','Author-led video series'],
+  cells:[
+   {h:'Positioning',li:['A slim, big-hearted adventure that turns a real Himalayan river into a rite of passage.','Courage isn’t the absence of fear, it’s crossing anyway for someone you love.','The next read for kids moving from picture books to chapter books.']},
+   {h:'Angles pitched to media',li:['<b>Human interest:</b> the bravest school run you’ve never heard of.','<b>Parenting:</b> talking to children about courage and fear.','<b>Listicle:</b> books that take kids to India’s rivers, forests and hills.','<b>Author profile:</b> the artist behind the art.']},
+   {h:'Social ideas',w:1,li:['<b>"My River Story":</b> a video of the author sharing the memory behind the book.','<b>"The day I was brave":</b> bookstagrammers share their own story with the book.','Hook lines for reviewers, like "Some rivers are wider on the inside."','School sessions in hill and river towns near the Ramganga, a natural fit for the setting.']}
+  ]}
+];
+const plan=document.getElementById('plan'),pbody=plan.querySelector('.pbody');
+const cover=b=>b.img?`<span class="img" style="background-image:url('img/${E(b.img)}')"></span>`:`<span class="ic">${IC[b.ic]}</span>`;
+let last=null;
+const open=i=>{const b=PLANS[i];
+ pbody.innerHTML=`<div class="ph"><div class="mini b-${b.id}"><span class="cv">${b.img?`<span class="img" style="background-image:url('img/${E(b.img)}')"></span>`:`<span class="ic">${IC[b.ic]}</span>`}</span></div><div><h3>${E(b.t)}</h3><p class="by">${E(b.by)}</p></div></div>
+ <p class="tag">${E(b.tag)}</p><div class="pres">${b.res.map(r=>`<span>${E(r)}</span>`).join('')}</div>${b.note?`<p class="by">${E(b.note)}</p>`:''}
+ <div class="pgrid">${b.cells.map(c=>`<div class="pcell${c.w?' w':''}"><h4>${E(c.h)}</h4>${c.ph?`<div class="phase">${c.ph.map(p=>`<div><b>${E(p[0])}</b>${E(p[1])}</div>`).join('')}</div>`:`<ul>${c.li.map(l=>`<li>${l}</li>`).join('')}</ul>`}</div>`).join('')}</div>`;
+ plan.classList.add('on');plan.setAttribute('aria-hidden','false');document.body.classList.add('lock');plan.querySelector('.sheet').scrollTop=0;plan.querySelector('.pclose').focus({preventScroll:true});};
+const close=()=>{plan.classList.remove('on');plan.setAttribute('aria-hidden','true');if(!document.querySelector('.stage.on'))document.body.classList.remove('lock');last&&last.focus({preventScroll:true})};
+window.PLX={PLANS,open:i=>{last=document.activeElement;open(i)},tile:b=>b.img?`<img src="img/${E(b.img)}" alt="">`:`<span class="tl b-${b.id}">${IC[b.ic]}</span>`};
+plan.addEventListener('click',e=>{if(e.target===plan||e.target.closest('.pclose'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&plan.classList.contains('on'))close()});
 }
 
 
