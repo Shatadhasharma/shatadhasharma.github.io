@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shatadha Sharma · Portfolio</title>
+<meta name="description" content="Shatadha Sharma, brand marketer and social media strategist. Work for d'you, Penguin Random House India, RallyGully, Marketing Masala and Visa2Fly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"TeX Gyre Heros";src:url(fonts/heros-regular.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap}
+@font-face{font-family:"TeX Gyre Heros";src:url(fonts/heros-bold.woff2) format("woff2");font-weight:600 800;font-style:normal;font-display:swap}
+@font-face{font-family:"TeX Gyre Heros";src:url(fonts/heros-italic.woff2) format("woff2");font-weight:400 500;font-style:italic;font-display:swap}
+:root{color-scheme:light;
+--bg:#fffafc;
+--ink:#2a1b23;
+--mute:#86677a;
+--soft:#4d3843;
+--pill:rgba(227,66,140,.07);
+--pill-h:rgba(227,66,140,.13);
+--glass:rgba(255,255,255,.72);
+--line:rgba(227,66,140,.12);
+--pink:#e3428c;
+--blush:#ffe4ef;
+--r:18px}
+:root,:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "TeX Gyre Heros","Helvetica Neue",Helvetica,Arial,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.01em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+::selection{background:#ffd3e6;color:#141414}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:2px solid var(--pink);outline-offset:2px;border-radius:999px}
+.pill{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 14px;border-radius:999px;background:var(--pill);font-size:13px;color:var(--soft);white-space:nowrap;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:background .2s,color .2s}
+a.pill:hover,button.pill:hover{background:var(--pill-h);color:var(--ink)}
+.group{display:inline-flex;background:var(--pill);border-radius:999px;padding:0 4px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.group .pill{background:none;padding:0 10px}
+.group .on{color:var(--ink)}
+.orb{width:26px;height:26px;border-radius:50%;flex:none;background:radial-gradient(circle at 34% 28%,#ffe0ee 0,#ff7cb8 26%,#f0479a 52%,#c42a7c 78%,#8f3fc4 100%);box-shadow:0 4px 12px rgba(240,71,154,.35)}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:12px;padding:14px 20px;pointer-events:none}
+header>*{pointer-events:auto}
+header .home{display:flex;align-items:center;margin-right:auto;gap:16px}
+.mid{display:flex;gap:4px;position:absolute;left:50%;transform:translateX(-50%)}
+@media(max-width:820px){.mid{display:none}}
+@media(max-width:460px){header .group .pill{padding:0 7px}}
+
+/* hero */
+main{padding:0 20px 140px}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding-top:96px;position:relative}
+.glow{position:absolute;width:min(760px,95vw);aspect-ratio:1;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-58%);background:conic-gradient(from 200deg,#ffc2dc,#ffb59c,#d8b9ff,#ffc2dc);filter:blur(80px);opacity:.38;pointer-events:none;z-index:-1}
+:root[data-theme=dark] .glow{opacity:.18}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .glow{opacity:.18}}
+.halo{position:relative;width:clamp(280px,42vw,480px);aspect-ratio:444/468;margin:0 auto -6px}
+.halo::before{content:"";position:absolute;inset:-14%;border-radius:50%;background:radial-gradient(circle at 50% 55%,rgba(255,170,205,.32) 0,rgba(255,200,185,.16) 40%,rgba(225,200,255,.08) 58%,transparent 72%);filter:blur(40px);z-index:-1;animation:breathe 6s ease-in-out infinite}
+:root[data-theme=dark] .halo::before{opacity:.6}
+@keyframes breathe{50%{transform:scale(1.06);opacity:.85}}
+@media(prefers-reduced-motion:reduce){.halo::before{animation:none}}
+.avatar{width:100%;height:100%;object-fit:contain;object-position:50% 100%;display:block;position:relative;filter:drop-shadow(0 14px 22px rgba(160,60,100,.18));-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 99%);mask-image:linear-gradient(180deg,#000 72%,transparent 99%)}
+h1{font-size:clamp(40px,6.4vw,76px);line-height:1.05;font-weight:600;letter-spacing:-.035em;margin:0}
+.role{font-size:clamp(24px,4vw,46px);line-height:1.1;font-weight:500;letter-spacing:-.03em;color:var(--mute);margin:10px 0 30px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.tags .pill{height:42px;padding:0 20px;font-size:16px}
+.cta{margin-top:38px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.cta .pill{height:54px;padding:0 30px;font-size:17px}
+.cta .main{background:var(--pink);color:#fff;box-shadow:0 12px 28px -12px rgba(227,66,140,.6)}
+.cta .main:hover{background:#c92e76;color:#fff}
+
+/* reveal */
+.rv{opacity:0;filter:blur(10px);transform:translateY(8px);transition:opacity .9s ease,filter .9s ease,transform .9s ease}
+.rv.in{opacity:1;filter:none;transform:none}
+.words span{opacity:.14;transition:opacity .5s}
+.words span.in{opacity:1}
+@media(prefers-reduced-motion:reduce){.rv,.words span{opacity:1;filter:none;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* sections */
+.col{max-width:640px;margin:0 auto}
+section{margin-top:110px}
+h2{font-size:15px;font-weight:500;color:var(--mute);margin:0 0 20px;letter-spacing:-.01em}
+h2 b{font-weight:500;color:var(--ink)}
+.lead{font-size:clamp(22px,2.8vw,28px);line-height:1.28;letter-spacing:-.025em;font-weight:500;margin:0 0 26px}
+.col p{color:var(--soft);margin:0 0 14px}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:1240px;margin:0 auto}
+.stat{background:var(--pill);border-radius:var(--r);padding:22px 20px}
+.stat b{display:block;font-size:clamp(30px,4vw,44px);line-height:1;font-weight:600;letter-spacing:-.04em}
+.stat b em{font-style:normal;color:var(--pink)}
+.stat span{display:block;margin-top:10px;font-size:13px;color:var(--soft);line-height:1.4}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* work */
+.wrap{max-width:1400px;margin:0 auto}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.bar h2{margin:0}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.filters .pill.on{background:var(--blush);color:var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+.tile{position:relative;display:block;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--pill);isolation:isolate}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.04)}
+.tile .name{position:absolute;top:16px;left:16px;height:34px;padding:0 14px;display:flex;align-items:center;border-radius:999px;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);font-size:15px;color:var(--ink);max-width:calc(100% - 80px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tile .go{position:absolute;top:16px;right:16px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:transform .3s}
+.tile:hover .go{transform:rotate(45deg)}
+.tile .go svg{width:12px;height:12px}
+.tile .meta{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:4px;opacity:0;transform:translateY(6px);transition:.35s}
+.tile:hover .meta,.tile:focus-visible .meta{opacity:1;transform:none}
+@media(hover:none){.tile .meta{opacity:1;transform:none}}
+.tile .meta span{font-size:12px;height:26px;padding:0 10px;display:inline-flex;align-items:center;border-radius:999px;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.tile .meta .num{background:var(--pink);color:#fff}
+.tile.text{padding:72px 24px 24px;display:flex;flex-direction:column;justify-content:flex-end;color:#2a1520}
+.tile.text .big{font-size:clamp(28px,3vw,38px);line-height:1.02;font-weight:600;letter-spacing:-.035em;margin:0 0 10px}
+.tile.text .sub{font-size:15px;line-height:1.4;opacity:.75;margin:0 0 70px;max-width:30ch}
+.tile.text .name{background:rgba(255,255,255,.6);color:#2a1520}
+.tile.text .go{background:rgba(255,255,255,.6);color:#2a1520}
+.tile .label{position:absolute;bottom:16px;right:16px;font-size:11px;color:rgba(0,0,0,.5)}
+.hide{display:none}
+.list .grid{grid-template-columns:minmax(0,1fr);gap:0}
+.list .tile{aspect-ratio:auto;border-radius:0;background:none;border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) auto;gap:16px;align-items:center;color:var(--ink)}
+.list .tile img,.list .tile .label,.list .tile .big,.list .tile .sub{display:none}
+.list .tile .name,.list .tile .go,.list .tile .meta{position:static;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;opacity:1;transform:none;padding:0;height:auto;max-width:none;color:var(--ink)}
+.list .tile .meta span{background:var(--pill);color:var(--soft)}
+.list .tile .meta .num{background:var(--blush);color:var(--pink)}
+@media(max-width:600px){.list .tile{grid-template-columns:minmax(0,1fr) auto}.list .tile .meta{grid-column:1/-1;order:3}}
+
+
+/* brands */
+.brand{padding:28px 0;border-top:1px solid var(--line)}
+.brand:first-of-type{border-top:0}
+.bhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;align-items:end;margin-bottom:18px}
+.bhead h3{margin:0;font-size:clamp(26px,3vw,36px);font-weight:600;letter-spacing:-.035em;line-height:1}
+.bhead .when{font-size:15px;color:var(--soft);margin:8px 0 0}
+.bhead .what{grid-column:1/-1;font-size:17px;line-height:1.45;margin:0;max-width:62ch}
+.bstats{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.bstats .pill{background:var(--blush);color:var(--pink)}
+@media(max-width:700px){.bhead{grid-template-columns:minmax(0,1fr)}.bstats{justify-content:flex-start}}
+.reel{flex:none;width:min(230px,60vw);scroll-snap-align:start}
+.reel a{position:relative;display:block;border-radius:var(--r);overflow:hidden;aspect-ratio:9/16;background:var(--blush)}
+.reel img{width:100%;height:100%;object-fit:cover}
+.reel.fit img{object-fit:contain}
+.reel .num{position:absolute;left:10px;bottom:10px;font-size:12px;height:26px;padding:0 10px;display:inline-flex;align-items:center;border-radius:999px;background:var(--pink);color:#fff}
+.reel .go{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.reel .go svg{width:11px;height:11px}
+.reel p{font-size:13px;color:var(--soft);margin:10px 4px 0;line-height:1.4}
+.reel p b{color:var(--ink);font-weight:500;display:block}
+/* shoutouts */
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.shot{flex:none;width:min(240px,62vw);scroll-snap-align:start}
+.shot a{display:block;border-radius:var(--r);overflow:hidden;aspect-ratio:9/16;background:var(--pill)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.shot p{font-size:13px;color:var(--soft);margin:10px 4px 0;line-height:1.4}
+.shot p b{color:var(--ink);font-weight:500;display:block}
+.railnav{display:flex;gap:6px}
+.railnav .pill{width:34px;padding:0;justify-content:center}
+
+/* definition lists */
+dl{margin:0}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+dt{color:var(--mute);font-size:14px;padding-top:2px}
+dd{margin:0}
+dd small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+dd ul{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:14.5px}
+dd li{margin:3px 0}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr);gap:4px}}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.copy{cursor:pointer;text-align:left}
+.copy:hover{color:var(--pink)}
+.hint{font-size:12px;color:var(--mute);margin-left:8px}
+a.lk:hover{color:var(--pink)}
+
+/* footer */
+footer{position:fixed;inset:auto 0 0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 20px;pointer-events:none}
+footer>*{pointer-events:auto}
+.now{width:250px;overflow:hidden;gap:8px}
+.now i{font-style:normal;color:var(--mute);flex:none}
+.tick{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.tick span{display:inline-block;padding-left:100%;animation:tk 14s linear infinite;white-space:nowrap}
+@keyframes tk{to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.tick span{animation:none;padding-left:0}}
+.social{display:flex;gap:4px}
+@media(max-width:820px){.now{display:none}footer .ver{display:none}}
+@media(max-width:520px){.social{display:none}}
+.toast{position:fixed;left:50%;top:64px;transform:translate(-50%,-10px);opacity:0;transition:.3s;z-index:30;background:var(--pink);color:#fff;font-size:13px;padding:8px 14px;border-radius:999px;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.tg svg{width:14px;height:14px}.tg .sun{display:none}:root[data-theme=dark] .tg .sun{display:block}:root[data-theme=dark] .tg .moon{display:none}
+@media(max-width:460px){.tg body,.pill,.stat,.tile{transition:background-color .35s,color .35s}
+.note{font-size:12px;color:var(--mute);margin-top:14px}
+/* ===== shelf ===== */
+.shelf{display:flex;gap:12px;height:clamp(380px,56vh,520px);max-width:1400px;margin:0 auto;perspective:1200px}
+.pan{--fg:#fff;position:relative;flex:1 1 0;min-width:0;border-radius:22px;overflow:hidden;cursor:pointer;isolation:isolate;color:var(--fg);text-align:left;padding:0;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;transition:flex-grow .8s cubic-bezier(.2,.85,.25,1),transform .6s cubic-bezier(.2,.85,.25,1),box-shadow .6s;box-shadow:0 30px 60px -38px rgba(20,10,40,.55)}
+.pan:focus-visible{outline:2px solid var(--pink);outline-offset:4px;border-radius:22px}
+@media(hover:hover) and (min-width:761px){.shelf:hover .pan{flex-grow:.8}.shelf .pan:hover,.shelf .pan:focus-visible{flex-grow:1.9;box-shadow:0 40px 70px -34px rgba(20,10,40,.6)}}
+.pan .art{position:absolute;inset:0;z-index:-1;overflow:hidden;--ly:clamp(120px,30%,190px)}
+.pan::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:3;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.38),inset 0 1px 0 rgba(255,255,255,.6);background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0) 32%,rgba(255,255,255,0) 70%,rgba(255,255,255,.08))}
+.pan::after{content:"";position:absolute;inset:-20%;z-index:2;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.34) 48%,rgba(255,255,255,.08) 53%,transparent 62%);transform:translateX(-70%);transition:transform 1.3s cubic-bezier(.2,.8,.2,1)}
+.pan:hover::after{transform:translateX(70%)}
+.pan .hd{position:absolute;left:20px;right:20px;top:18px;z-index:4;pointer-events:none}
+.pan .no{display:block;font-size:clamp(78px,8.6vw,138px);font-weight:700;line-height:.78;letter-spacing:-.065em;opacity:.92;clip-path:inset(0 0 40% 0);margin-left:-.04em}
+.pan .tt{display:block;font-size:clamp(26px,2.5vw,40px);font-weight:600;line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+.pan .sb{display:block;font-size:13px;opacity:.85;margin-top:8px;letter-spacing:.01em}
+.pan .ft{position:absolute;left:16px;right:16px;bottom:16px;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:8px;pointer-events:none}
+.pan .ft span{height:30px;padding:0 12px;border-radius:999px;display:inline-flex;align-items:center;font-size:12px;background:rgba(255,255,255,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);white-space:nowrap}
+.pan .ft .op{opacity:0;transform:translateY(6px);transition:.45s}
+.pan:hover .ft .op,.pan:focus-visible .ft .op{opacity:1;transform:none}
+@media(hover:none),(max-width:760px){.pan .ft .op{opacity:1;transform:none}}
+.pan .phero{position:absolute;inset:0;transition:transform 1s cubic-bezier(.34,1.4,.64,1)}
+.pan:hover .phero{transform:translateY(-8px) scale(1.035)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@keyframes drift{from{transform:translateX(-14%)}to{transform:translateX(14%)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes bounce{0%,100%{transform:translateY(0)}45%{transform:translateY(-38px)}}
+
+/* 01 visa2fly */
+.a-v2f{background:radial-gradient(120% 70% at 20% 0,#9cc3ff 0,transparent 55%),linear-gradient(180deg,#5d97ea 0,#2f6bd0 42%,#1f43b2 78%,#1a096d 100%)}
+.a-v2f .type{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;font-weight:700;letter-spacing:-.05em;line-height:.82;color:rgba(255,255,255,.14);font-size:clamp(64px,7vw,112px);justify-content:flex-start;padding-top:calc(var(--ly) - 10px)}
+.a-v2f .type b:nth-child(2){color:rgba(255,214,120,.22)}
+.cloud{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,.55) 55%,rgba(255,255,255,0));filter:blur(2px);opacity:.5;animation:drift 16s ease-in-out infinite alternate}
+.cloud.c1{width:150%;height:13%;left:-25%;top:64%}
+.cloud.c2{width:110%;height:10%;left:-5%;top:76%;animation-duration:22s;animation-direction:alternate-reverse;opacity:.4}
+.cloud.c3{width:90%;height:8%;left:20%;top:86%;animation-duration:19s;opacity:.3}
+.a-v2f .orb2{position:absolute;left:50%;top:calc(var(--ly) + min(40%,120px));z-index:3;width:150%;aspect-ratio:1/.42;transform:translate(-50%,-50%) rotate(-14deg)}
+.a-v2f .orb2 svg{width:100%;height:100%;overflow:visible}
+.a-v2f .plane{filter:drop-shadow(0 4px 5px rgba(10,0,60,.35))}
+.a-v2f .lg{position:absolute;left:50%;top:var(--ly);width:min(80%,240px);transform:translate(-50%,0);z-index:2;filter:drop-shadow(0 6px 16px rgba(10,0,60,.35))}
+
+/* 02 masala */
+.a-mm{background:repeating-conic-gradient(from 0deg at 50% 45%,#ea4b2c 0 7deg,#f26b36 7deg 14deg);}
+.a-mm::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 55% at 50% 45%,rgba(255,215,160,.0),rgba(170,30,20,.35) 80%),linear-gradient(180deg,rgba(140,20,15,.35),rgba(140,20,15,0) 40%)}
+.a-mm .lg{position:absolute;left:50%;top:var(--ly);width:min(96%,380px);transform:translate(-50%,0) rotate(-7deg);filter:drop-shadow(0 18px 24px rgba(90,10,5,.45));z-index:1}
+.a-mm .lgw{position:absolute;inset:0;animation:bob 6s ease-in-out infinite;z-index:1}
+
+/* 03 rallygully */
+.a-rg{background:radial-gradient(90% 60% at 50% 75%,#7a44b3 0,#55237f 55%,#3a145c 100%)}
+.a-rg .court{position:absolute;left:-10%;right:-10%;bottom:-6%;height:40%;border-top:2px solid rgba(255,255,255,.28);background:linear-gradient(90deg,transparent 49.6%,rgba(255,255,255,.22) 49.6% 50.4%,transparent 50.4%);transform:perspective(400px) rotateX(55deg);transform-origin:bottom}
+.a-rg .lg{position:absolute;left:50%;top:var(--ly);width:min(88%,300px);transform:translate(-50%,0) rotate(-8deg);filter:drop-shadow(0 18px 22px rgba(20,0,40,.5))}
+.a-rg .ball{position:absolute;right:14%;top:calc(var(--ly) - 30px);width:clamp(34px,3.4vw,52px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffd29a,#f39226 45%,#d06a10);box-shadow:0 10px 18px rgba(20,0,40,.4);animation:bounce 2.4s cubic-bezier(.45,0,.55,1) infinite}
+.a-rg .ball::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,rgba(120,40,0,.45) 0 6%,transparent 7%) 0 0/34% 34%}
+
+/* 04 penguin */
+.pan.p-prh{--fg:#fff}
+.a-prh{background:#f3eadb}
+.a-prh .band{position:absolute;left:0;right:0;background:linear-gradient(180deg,#f47b20,#ec6d12)}
+.a-prh .band.t{top:0;height:calc(var(--ly) + 30px)}
+.a-prh .band.b{bottom:0;height:16%}
+.a-prh .band.t::after,.a-prh .band.b::before{content:"";position:absolute;left:0;right:0;height:5px;background:#f3eadb}
+.a-prh .band.t::after{bottom:8px}.a-prh .band.b::before{top:8px}
+.a-prh .lg{position:absolute;left:50%;top:var(--ly);height:min(42%,200px);transform:translate(-50%,0) rotate(-5deg);filter:drop-shadow(0 16px 18px rgba(120,60,10,.28))}
+.a-prh .lgw{position:absolute;inset:0;animation:bob 7s ease-in-out infinite}
+
+/* 05 d'you */
+.a-dy{background:radial-gradient(80% 50% at 50% 100%,#e9d6e4 0,transparent 70%),linear-gradient(180deg,#a9cdfb 0,#bcd8fd 50%,#dbe7fb 100%)}
+.a-dy .prod{position:absolute;left:0;right:0;bottom:-14px;top:calc(var(--ly) + 10px);background:url(img/dy-launch.jpg) 50% 35%/cover no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%);mask-image:linear-gradient(180deg,transparent,#000 30%);animation:bob 7s ease-in-out infinite}
+.a-dy .wm{position:absolute;left:0;right:0;z-index:2;top:calc(var(--ly) + 0px);text-align:center}
+.a-dy .wm img{width:min(70%,240px);filter:drop-shadow(0 4px 14px rgba(60,90,160,.25))}
+.a-dy .sticks{position:absolute;left:50%;bottom:auto;top:calc(var(--ly) + 70px);transform:translateX(-50%);display:flex;gap:16px;align-items:flex-end}
+.stk{position:relative;width:clamp(44px,4vw,62px);height:clamp(130px,14vw,190px);border-radius:12px/7px;background:linear-gradient(90deg,#5b3c4a,#8a6676 28%,#b18f9e 46%,#8a6676 70%,#4f3340);box-shadow:0 22px 26px -10px rgba(60,30,50,.45)}
+.stk::before{content:"";position:absolute;left:0;right:0;top:-7px;height:14px;border-radius:50%;background:radial-gradient(ellipse at 45% 40%,#b996a5,#7c5868)}
+.stk i{position:absolute;left:0;right:0;top:-6px;text-align:center;font:italic 600 11px/1 Georgia,serif;color:rgba(60,30,45,.6)}
+.stk.lo{height:clamp(96px,10vw,140px);background:linear-gradient(90deg,#5b3c4a,#8a6676 28%,#b18f9e 46%,#8a6676 70%,#4f3340)}
+.stk.lo::before{background:radial-gradient(ellipse at 45% 40%,#f0c8ae,#cf977a)}
+.stk.lo::after{content:"";position:absolute;left:6%;right:6%;top:-26px;height:24px;border-radius:40% 40% 6px 6px/60% 60% 6px 6px;background:linear-gradient(90deg,#c58b70,#e8b498 45%,#c4876b)}
+.stk.lo i{display:none}
+.a-dy .sticks{animation:bob 6.5s ease-in-out infinite}
+.pan.p-dy{--fg:#fff}
+.p-dy .hd,.p-v2f .hd{text-shadow:0 1px 14px rgba(30,60,140,.35)}
+
+/* stage */
+.stage{position:fixed;inset:0;z-index:60;visibility:hidden;clip-path:inset(var(--ct,0) var(--cr,0) var(--cb,0) var(--cl,0) round var(--cra,22px));transition:clip-path .75s cubic-bezier(.7,0,.2,1),visibility 0s .75s;color:var(--sfg,#fff);overflow:hidden}
+.stage.on{visibility:visible;transition:clip-path .75s cubic-bezier(.7,0,.2,1),visibility 0s}
+.stage>.art{position:absolute;inset:0;z-index:-1}
+.stage .art .art{position:absolute;inset:0}
+.stage>.art::before{content:"";position:absolute;inset:0;z-index:5;backdrop-filter:blur(var(--sb,0px));-webkit-backdrop-filter:blur(var(--sb,0px));background:rgba(15,8,25,var(--sdim,0));transition:.8s .3s}
+.stage.open>.art::before{--sb:14px;--sdim:.28}
+.shd{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;gap:16px;padding:22px clamp(18px,3vw,40px);opacity:0;transform:translateY(-12px);transition:.6s .35s}
+.stage.open .shd{opacity:1;transform:none}
+.shd .sno{font-size:44px;font-weight:700;letter-spacing:-.06em;line-height:1;opacity:.9}
+.shd h3{margin:0;font-size:clamp(20px,2.2vw,30px);font-weight:500;letter-spacing:-.03em;line-height:1.1}
+.shd p{margin:2px 0 0;font-size:13.5px;opacity:.82}
+.shd .ss{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.shd .ss span,.sclose{height:34px;padding:0 14px;border-radius:999px;display:inline-flex;align-items:center;font-size:13px;background:rgba(255,255,255,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);color:inherit;white-space:nowrap}
+.sclose{width:40px;height:40px;padding:0;justify-content:center;font-size:20px;flex:none}
+.sclose:hover{background:rgba(255,255,255,.32)}
+.strip{position:absolute;left:0;right:0;top:50%;transform:translateY(-44%);display:flex;align-items:center;gap:clamp(16px,2vw,28px);overflow-x:auto;overflow-y:visible;padding:40px clamp(24px,6vw,90px);scroll-snap-type:x proximity;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.strip::-webkit-scrollbar{display:none}
+.card{flex:none;padding:0;height:clamp(240px,56vh,540px);scroll-snap-align:center;border-radius:16px;overflow:hidden;cursor:zoom-in;background:rgba(255,255,255,.15);box-shadow:0 28px 50px -22px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.25);opacity:0;transform:translate(var(--fx,0),90px) scale(.55) rotate(calc(var(--r) * 3));transition:transform .9s cubic-bezier(.34,1.5,.64,1) var(--d),opacity .45s var(--d),box-shadow .4s}
+.card img{height:100%;width:auto;display:block;max-width:none}
+.stage.open .card{opacity:1;transform:rotate(var(--r))}
+.stage.open .card:hover{transform:translateY(-12px) scale(1.035) rotate(0deg);transition-delay:0s;box-shadow:0 40px 60px -22px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.4)}
+.shint{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:12.5px;opacity:0;transition:.6s .9s}
+.stage.open .shint{opacity:.75}
+@media(max-width:760px){
+ .shelf{height:auto;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:6px 20px 18px;scrollbar-width:none;perspective:none}
+ .shelf::-webkit-scrollbar{display:none}
+ .pan{flex:0 0 72vw;height:min(100vw,460px);scroll-snap-align:center;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+ .pan .no{display:none}.pan .tt{font-size:32px}
+ .shd{flex-wrap:wrap;gap:10px 12px;padding:16px 18px}
+ .shd .sno{font-size:32px}
+ .shd .ss{order:5;margin-left:0;width:100%}
+ .sclose{margin-left:auto}
+ .strip{top:auto;bottom:56px;transform:none;padding:24px 10vw}
+ .card{height:min(58vh,128vw)}
+ .shint{bottom:18px}
+}
+.lb{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(10,6,16,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s}
+.lb.on{opacity:1;visibility:visible;transition:opacity .35s}
+.lb figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;transform:scale(.92);transition:transform .5s cubic-bezier(.34,1.5,.64,1)}
+.lb.on figure{transform:none}
+.lb img{max-width:min(92vw,900px);max-height:80vh;border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.lb figcaption{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center;color:#fff;font-size:14px}
+.lb figcaption a,.lb figcaption button{height:34px;padding:0 14px;border-radius:999px;display:inline-flex;align-items:center;background:rgba(255,255,255,.16);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);color:#fff;font-size:13px}
+.lb figcaption a:hover,.lb figcaption button:hover{background:rgba(255,255,255,.3)}
+body.lock{overflow:hidden}
+@media(prefers-reduced-motion:reduce){.pan,.pan::after,.pan .phero,.card,.stage,.cloud,.a-v2f .plane,.a-rg .ball,.lgw,.a-dy .sticks{transition:none!important;animation:none!important}}
+
+/* serif accents */
+:root{--serif:"Instrument Serif","Times New Roman",serif}
+h1{font-family:var(--serif);font-weight:400!important;letter-spacing:-.02em!important;font-size:clamp(52px,8vw,104px)!important;line-height:.98!important}
+.role{font-family:var(--serif);font-style:italic;font-weight:400!important;letter-spacing:-.01em!important}
+.lead{font-family:var(--serif);font-weight:400!important;font-size:clamp(28px,3.6vw,40px)!important;line-height:1.15!important;letter-spacing:-.01em!important}
+.stat b{font-family:var(--serif);font-weight:400!important;font-size:clamp(44px,5.6vw,68px)!important;letter-spacing:-.02em!important}
+.bar h2 b,section>h2{font-family:var(--serif);font-weight:400}
+.bar h2 b{font-size:clamp(26px,3vw,36px);letter-spacing:-.01em;margin-right:4px}
+section>h2{font-size:clamp(26px,3vw,36px);color:var(--ink);letter-spacing:-.01em}
+.bhead h3{font-family:var(--serif);font-weight:400!important;font-size:clamp(32px,3.6vw,46px)!important;letter-spacing:-.01em!important}
+.pan .tt{font-family:var(--serif);font-weight:400!important;letter-spacing:-.01em!important;font-size:clamp(32px,3vw,48px)!important;line-height:.98!important}
+.shd h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,42px);letter-spacing:-.01em}
+.reel p b,.shot p b,dd>b,dd>strong{font-weight:600}
+footer{justify-content:center}
+@media(max-width:520px){.social{display:flex}}
+.social .pill{background:rgba(255,255,255,.75);box-shadow:0 6px 18px -10px rgba(227,66,140,.45)}
+.card.lkc{aspect-ratio:9/16;display:flex;flex-direction:column;justify-content:space-between;padding:22px 20px;cursor:pointer;color:#fff;text-align:left;background:linear-gradient(160deg,rgba(255,255,255,.34),rgba(255,255,255,.1));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.lk-k{font-size:12px;letter-spacing:.04em;text-transform:uppercase;opacity:.85}
+.lk-t{font-family:var(--serif);font-size:clamp(28px,2.6vw,40px);line-height:1;letter-spacing:-.01em}
+.lk-o{font-size:13px;height:34px;align-self:flex-start;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.22);box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+.card.lkc:hover .lk-o{background:rgba(255,255,255,.4)}
+
+
+/* ===== penguin folders ===== */
+.card.lockc{cursor:default;height:auto;align-self:center;width:min(70vw,300px);padding:26px 24px;border-radius:22px;display:flex;flex-direction:column;gap:8px;color:#fff;background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,.08));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),0 30px 50px -28px rgba(60,20,40,.5)}
+.card.lockc svg{width:34px;height:34px;opacity:.9}
+.card.lockc .lk-n{font-size:14px;line-height:1.4;opacity:.85}
+.card.fold,.card.bk{cursor:pointer;text-align:left;color:#2a1b23}
+.pf{--f1:#ffd6df;--f2:#f6b3c4;position:relative;display:block;width:100%;aspect-ratio:5/4.6}
+.pf .pb{position:absolute;left:0;right:0;top:22%;bottom:0;border-radius:6px 16px 16px 16px;background:var(--f2)}
+.pf .pb::before{content:"";position:absolute;left:0;top:-7%;width:38%;height:12%;border-radius:10px 14px 0 0;background:var(--f2)}
+.pf .pk{position:absolute;inset:0 4% 40%;transition:transform .7s cubic-bezier(.34,1.5,.64,1)}
+.pf .pk>*{position:absolute;bottom:0;width:44%;height:auto!important;aspect-ratio:4/5;object-fit:cover;border-radius:4px;box-shadow:0 8px 18px -8px rgba(0,0,0,.4);background:#fff;overflow:hidden;display:block;max-width:none!important}
+.pf .pk>:nth-child(1){left:4%;transform:rotate(-8deg)}
+.pf .pk>:nth-child(2){left:30%;bottom:6%;z-index:1;transform:rotate(3deg)}
+.pf .pk>:nth-child(3){right:2%;transform:rotate(9deg)}
+.pf .pfr{position:absolute;left:0;right:0;top:40%;bottom:0;border-radius:14px;background:var(--f1);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 18px 30px -20px rgba(60,20,40,.35);transform-origin:bottom;transition:transform .6s cubic-bezier(.2,.85,.25,1)}
+a:hover>.pf .pk,button:hover>.pf .pk{transform:translateY(-16px)}
+a:hover>.pf .pfr,button:hover>.pf .pfr{transform:perspective(700px) rotateX(-10deg)}
+.pf-pink{--f1:#ffd6df;--f2:#f4a9bc}.pf-peach{--f1:#f8cf92;--f2:#f39a3a}.pf-lilac{--f1:#efb8f2;--f2:#d97ee0}.pf-sky{--f1:#b6e2f6;--f2:#6ab7dc}.pf-butter{--f1:#f6dc8e;--f2:#f0b83a}
+.pfl{display:block;text-align:center;margin-top:12px;font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.2vw,28px);line-height:1.05}
+.pfc{display:block;text-align:center;font-size:12px;opacity:.7;margin-top:4px}
+.card.fold{height:auto;width:min(74vw,380px);background:none;box-shadow:none;overflow:visible;cursor:pointer;color:inherit;padding:0}
+.cases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,44px);margin-top:clamp(36px,5vw,64px)}
+.cases a{display:block;color:var(--ink);text-decoration:none}
+.cases h3{grid-column:1/-1;margin:0 0 4px;font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,40px)}
+@media(max-width:760px){.cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card.bk{height:auto;align-self:center;width:auto;padding:14px 20px;border-radius:999px;background:rgba(255,255,255,.85);display:flex;gap:8px;align-items:center;font-size:14px;cursor:pointer}
+
+/* ===== mobile menu ===== */
+.burger,.menu{display:none}
+@media(max-width:760px){
+ header nav.group,#wt,header .mid,footer{display:none!important}
+ .burger{display:grid;place-content:center;gap:5px;width:48px;height:48px;border-radius:50%;margin-left:auto;background:rgba(255,255,255,.75);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 8px 22px -12px rgba(227,66,140,.5),inset 0 0 0 1px rgba(227,66,140,.12);cursor:pointer}
+ .burger span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .35s,opacity .25s}
+ .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+ .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+ .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ .menu{display:flex;flex-direction:column;position:absolute;top:72px;right:16px;left:16px;padding:10px;border-radius:24px;background:rgba(255,250,252,.92);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 30px 60px -30px rgba(120,30,70,.45),inset 0 0 0 1px rgba(227,66,140,.12);opacity:0;transform:translateY(-10px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .3s,transform .4s cubic-bezier(.2,.85,.25,1)}
+ .menu.on{opacity:1;transform:none;pointer-events:auto}
+ .menu>a,.menu>button{display:block;text-align:left;padding:14px 16px;border-radius:14px;font-family:var(--serif);font-size:30px;line-height:1;color:var(--ink);text-decoration:none;background:none;border:0;cursor:pointer}
+ .menu>a:active,.menu>button:active{background:var(--pill)}
+ .menu>button{color:var(--pink)}
+ .mrow{display:flex;gap:8px;padding:8px 6px 4px;border-top:1px solid var(--line);margin-top:6px}
+ .mrow a{flex:1;text-align:center;padding:12px;border-radius:999px;background:var(--pill);color:var(--ink);text-decoration:none;font-size:15px}
+}
+/* highlight cards */
+.reel.note .nt{aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:22px 20px;color:#fff;background:radial-gradient(120% 70% at 20% 0%,#ff9ac4,transparent 60%),linear-gradient(165deg,#e3428c,#8e1f5c);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+.reel.note .nt .k{font-size:12px;letter-spacing:.04em;text-transform:uppercase;opacity:.9}
+.reel.note .nt b{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3vw,42px);line-height:1;letter-spacing:-.01em}
+.reel.note .nt .d{font-size:14px;line-height:1.45;opacity:.92}
+.reel.note.alt .nt{background:radial-gradient(120% 70% at 20% 0%,#ffd08a,transparent 60%),linear-gradient(165deg,#f0662f,#b8331f)}
+/* keep the floating socials off the hero */
+footer{transition:opacity .4s,transform .4s}
+footer.away{opacity:0;transform:translateY(16px)}
+footer.away>*{pointer-events:none}
+@media(max-height:780px) and (min-width:761px){.halo{width:clamp(220px,42vh,420px)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="home">
+    <a href="#top" class="orb" aria-label="Shatadha Sharma, back to top"></a>
+    <nav class="group" aria-label="Main">
+      <a class="pill on" href="#work">Work</a>
+      <a class="pill" href="#brands">Brands</a>
+      <a class="pill" href="#about">About</a>
+      <a class="pill" href="#experience">Experience</a>
+    </nav>
+  </div>
+  <div class="mid">
+    <span class="pill" id="clock" title="Local time in New Delhi">New Delhi</span>
+    <span class="pill">Brand &amp; social</span>
+  </div>
+  <button class="pill" id="wt" type="button">Work together</button>
+  <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <div class="menu" id="menu" aria-hidden="true">
+    <a href="#work">Work</a><a href="#brands">Brands</a><a href="#about">About</a><a href="#experience">Experience</a>
+    <button type="button" id="mwt">Work together</button>
+    <div class="mrow"><a class="ms" href="https://www.linkedin.com/in/shatadha-sharma-3891531a7/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="ms" href="https://www.instagram.com/themarketingmasala_/" target="_blank" rel="noopener">Instagram ↗</a></div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="glow"></div>
+    <div>
+      <div class="halo rv"><img class="avatar" src="img/photo-cut.webp" alt="Shatadha Sharma"></div>
+      <h1 class="rv">Shatadha Sharma</h1>
+      <p class="role rv">Brand marketer &amp; social media strategist</p>
+      <div class="tags rv">
+        <span class="pill">Social media at d'you skincare &amp; d'you colour</span>
+        <span class="pill">Co-founder, Marketing Masala</span>
+        <span class="pill">New Delhi</span>
+      </div>
+      <div class="cta rv">
+        <a class="pill main" href="#work">See my work</a>
+        <a class="pill" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about" class="col">
+    <h2>About</h2>
+    <p class="lead words">I'm obsessed with the why behind the scroll. I turn ideas into content that connects, and strategies that actually work.</p>
+    <p class="rv">I'm a brand marketer who learned marketing by doing it. At 21 I was the only person on marketing at RallyGully, running every funnel, channel and vertical while the brand was scaling. I now work on social for d'you skincare, a 104K-follower brand, and have worked on 2 of its product launches, including its first makeup line, d'you colour. I grew a travel brand's Instagram by more than 10,000 followers in a month as its on-camera face, and planned go-to-market for 10+ children's books at Penguin Random House India.</p>
+    <p class="rv">On the side I co-founded Marketing Masala, a page that breaks down how Indian brands market themselves. Brands like Hibiscus Monkey, Indu and Amama have reshared its work. I like stories backed by insight, creativity with intent, and brands that stand for something real.</p>
+  </section>
+
+  <section>
+    <div class="stats">
+      <div class="stat rv"><b>1M<em>+</em></b><span>views across my campaigns at Visa2Fly, RallyGully, Penguin, d'you and Marketing Masala</span></div>
+      <div class="stat rv"><b>17K<em>+</em></b><span>people who hit follow, across four brand pages and one page of my own</span></div>
+      <div class="stat rv"><b>10<em>+</em></b><span>children's titles taken to market at Penguin Random House India</span></div>
+      <div class="stat rv"><b>4</b><span>brands across travel, sport, publishing and beauty, plus Marketing Masala, the page I co-founded</span></div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap">
+    <div class="bar">
+      <h2><b>Selected work</b></h2>
+    </div>
+    <div class="shelf rv" id="shelf"></div>
+    <div class="cases"><h3 class="rv">Case studies</h3><a class="rv" href="https://drive.google.com/drive/folders/1myxLn5rG62jQH0C_kKoXb22xrMVwDEXm?usp=sharing" target="_blank" rel="noopener"><span class="pf pf-peach"><span class="pb"></span><span class="pk"><img src="img/indu.jpg" alt="" loading="lazy"><img src="img/amama.jpg" alt="" loading="lazy"><img src="img/hibiscus.jpg" alt="" loading="lazy"></span><span class="pfr"></span></span><span class="pfl">Desi Disruptors</span><span class="pfc">Full deck ↗</span></a><a class="rv" href="https://drive.google.com/drive/folders/1fYaLJKr_hc__4ND280kYh5uKjmWJF0dJ?usp=sharing" target="_blank" rel="noopener"><span class="pf pf-sky"><span class="pb"></span><span class="pk"><img src="img/amul.jpg" alt="" loading="lazy"><img src="img/fevicol.jpg" alt="" loading="lazy"><img src="img/noice.jpg" alt="" loading="lazy"></span><span class="pfr"></span></span><span class="pfl">The Indian Giants</span><span class="pfc">Full deck ↗</span></a><a class="rv" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7374075420725616640/" target="_blank" rel="noopener"><span class="pf pf-lilac"><span class="pb"></span><span class="pk"><img src="img/archetype.jpg" alt="" loading="lazy"><img src="img/microseries.jpg" alt="" loading="lazy"><img src="img/mm-dyou.jpg" alt="" loading="lazy"></span><span class="pfr"></span></span><span class="pfl">Marketing Thali</span><span class="pfc">On LinkedIn ↗</span></a><a class="rv" href="https://www.instagram.com/p/DP6qbSEk1Jw/" target="_blank" rel="noopener"><span class="pf pf-butter"><span class="pb"></span><span class="pk"><img src="img/mm-diwali.jpg" alt="" loading="lazy"><img src="img/raksha.jpg" alt="" loading="lazy"><img src="img/mm-sept.jpg" alt="" loading="lazy"></span><span class="pfr"></span></span><span class="pfl">Festive roundups</span><span class="pfc">On Instagram ↗</span></a></div>
+  </section>
+
+  <section id="brands" class="wrap">
+    <div class="bar">
+      <h2><b>At the brands</b></h2>
+    </div>
+    <div id="brandsBody"></div>
+  </section>
+
+  <section class="wrap">
+    <div class="bar">
+      <h2><b>Shoutouts</b></h2>
+      <div class="railnav"><button class="pill" id="prev" aria-label="Previous">&larr;</button><button class="pill" id="next" aria-label="Next">&rarr;</button></div>
+    </div>
+    <div class="rail" id="rail"></div>
+  </section>
+
+  <section id="experience" class="col">
+    <h2>Work experience</h2>
+    <dl id="exp"></dl>
+  </section>
+
+  <section class="col">
+    <h2>Leadership</h2>
+    <dl id="lead"></dl>
+  </section>
+
+  <section class="col">
+    <h2>Expertise</h2>
+    <div class="chips" id="skills"></div>
+  </section>
+
+  <section class="col">
+    <h2>Education &amp; learning</h2>
+    <dl id="edu"></dl>
+  </section>
+
+  <section id="contact" class="col">
+    <h2>Contact</h2>
+    <dl>
+      <div class="row"><dt>Email</dt><dd><button class="copy" id="mail" type="button">shatadhasharma@gmail.com</button><span class="hint" id="mailhint">Click to copy</span></dd></div>
+      <div class="row"><dt>Socials</dt><dd class="chips">
+        <a class="pill" href="https://www.linkedin.com/in/shatadha-sharma-3891531a7/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="pill" href="https://www.instagram.com/themarketingmasala_/" target="_blank" rel="noopener">Marketing Masala ↗</a>
+      </dd></div>
+      <div class="row"><dt>Based in</dt><dd>New Delhi, India</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <nav class="social" aria-label="Social">
+    <a class="pill" href="https://www.linkedin.com/in/shatadha-sharma-3891531a7/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="pill" href="https://www.instagram.com/themarketingmasala_/" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+</footer>
+<div class="toast" id="toast">Email copied</div>
+<div class="stage" id="stage" role="dialog" aria-modal="true" aria-label="My work" aria-hidden="true">
+  <div class="art sart"></div>
+  <div class="shd"><span class="sno"></span><div><h3></h3><p class="srole"></p></div><div class="ss"></div><button class="sclose" type="button" aria-label="Close">&times;</button></div>
+  <div class="strip"></div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Post"><figure><img src="" alt=""><figcaption></figcaption></figure></div>
+
+<script>
+{
+const root=document.documentElement;try{localStorage.removeItem('ss-theme')}catch(e){}
+const LI='https://www.linkedin.com/feed/update/urn:li:';
+const arrow='<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9 9 3M4 3h5v5"/></svg>';
+const work=[
+ {b:"d'you",t:"Liminal Face Stick launch",tags:["Launch campaign","Social team"],num:"5K followers · 50% engagement",bg:"#f7dbe6",big:"Liminal Face Stick",sub:"d'you's first makeup launch. She was one of the 3-person social team behind it.",lab:"Figures from d'you's content lead on LinkedIn",u:LI+"ugcPost:7529493225338925057/"},
+ {b:"Penguin",t:"TTBC creator campaign",tags:["Influencer strategy","4 titles"],num:"200K+ views",bg:"#ffe6d5",big:"TTBC, a 4-title national campaign",sub:"Creator campaign for young readers, plus go-to-market for 10+ children's books.",lab:"Penguin Random House India"},
+ {b:"Visa2Fly",t:"South Korea reel",tags:["On-camera host","Script & edit"],num:"120K+ views overall",img:"v2f-korea.jpg",u:"https://www.instagram.com/visa2flyofficial/"},
+ {b:"Visa2Fly",t:"Schengen summer reel",tags:["On-camera host","Script & edit"],num:"10K+ followers in a month",img:"v2f-europe.jpg",u:"https://www.instagram.com/reel/DJJwuTFI6bo/"},
+ {b:"Marketing Masala",t:"d'you's offline activations",tags:["Marketing Thali ep 3","Carousel"],img:"mm-dyou.jpg",u:LI+"ugcPost:7389336589514219520/"},
+ {b:"Marketing Masala",t:"Diwali gifting, branded",tags:["Festive roundup","Instagram carousel"],img:"mm-diwali.jpg",u:"https://www.instagram.com/p/DP6qbSEk1Jw/"},
+ {b:"Marketing Masala",t:"Hibiscus Monkey's Ludo box",tags:["Desi Disruptors ep 4","Reshared by the brand"],img:"hibiscus.jpg",u:LI+"ugcPost:7381185508791656448/"},
+ {b:"Marketing Masala",t:"Amama Jewels",tags:["Desi Disruptors ep 2","Reshared by the brand"],img:"amama.jpg",u:"https://www.instagram.com/p/DNqXwEmTxqC/"},
+ {b:"Marketing Masala",t:"Indu Ice Cream",tags:["Desi Disruptors ep 1","Reshared by the brand"],img:"indu.jpg",u:"https://www.instagram.com/p/DNVe718TfTG/"},
+ {b:"Marketing Masala",t:"Gully Labs, the giant shoe",tags:["Desi Disruptors ep 3","Carousel"],img:"gullylabs.jpg",u:LI+"ugcPost:7376881336650948608/"},
+ {b:"Marketing Masala",t:"September's festive marketing",tags:["Monthly roundup","Instagram carousel"],img:"mm-sept.jpg",u:"https://www.instagram.com/p/DPRb61nE5vy/"},
+ {b:"Marketing Masala",t:"Micro-series storytelling",tags:["Marketing Thali ep 2","Carousel"],img:"microseries.jpg",u:LI+"ugcPost:7378133798699507712/"},
+ {b:"Marketing Masala",t:"Brand archetypes",tags:["Marketing Thali ep 1","Pixel-game carousel"],img:"archetype.jpg",u:LI+"ugcPost:7374075420725616640/"},
+ {b:"Marketing Masala",t:"Kay Beauty goes to London",tags:["Star Spice Rack","Carousel"],img:"kay.jpg",u:LI+"ugcPost:7371198748196245505/"},
+ {b:"Marketing Masala",t:"Top 5 moments of August",tags:["Monthly roundup","Carousel"],img:"top5aug.jpg",u:LI+"ugcPost:7368257815708168193/"},
+ {b:"Marketing Masala",t:"Noice by Instamart",tags:["Case study","Carousel"],img:"noice.jpg",u:LI+"ugcPost:7366717163883151361/"},
+ {b:"Marketing Masala",t:"Fevicol",tags:["Legacy brand case study","Carousel"],img:"fevicol.jpg",u:"https://www.instagram.com/p/DNf_GfATEhX/"},
+ {b:"Marketing Masala",t:"Amul's topical ads",tags:["Legacy brand case study","Carousel"],img:"amul.jpg",u:"https://www.instagram.com/p/DNKUJ3MTAla/"},
+ {b:"Marketing Masala",t:"Raksha Bandhan ads",tags:["Festive roundup","Carousel"],img:"raksha.jpg",u:LI+"ugcPost:7360017833113636864/"},
+{b:"Marketing Masala",t:"The page launch",tags:["Co-founder intro","Instagram carousel"],img:"mm-intro.jpg",u:"https://www.instagram.com/p/DNFajWWTdua/"},
+ {b:"RallyGully",t:"Commons, Noida launch",tags:["Multi-sport carnival","5 cities, 10 pages"],num:"500+ people in 2 days",bg:"#e3e6fb",big:"Commons, Noida",sub:"Launch carnival for RallyGully's largest venue. She ran marketing across 5 cities.",lab:"Figure from RallyGully's co-founder on LinkedIn",u:LI+"share:7445339099714203648/"}
+];
+const shots=[
+ {img:"hibiscus-story.jpg",t:"Hibiscus Monkey",d:"Reshared the Desi Disruptors episode on its story"},
+ {img:"hibiscus-repost.jpg",t:"Hibiscus Monkey on LinkedIn",d:"Reposted the carousel; its co-founder commented too"},
+ {img:"indu-story.jpg",t:"Indu Ice Cream",d:"Reshared the first Desi Disruptors episode"}
+];
+const exp=[
+ ["Oct 2026 to now","Social Media Intern","d'you skincare &amp; d'you colour",["Handles social for d'you skincare (104K followers) and worked on 2 product launches.","Part of the 3-person team behind d'you's first makeup launch; grew the invite-only \u201cd'you want in\u201d account from 0 to 5K organic followers in 20 days at a 50% engagement rate, with 1,900+ early-access sign-ups.","Led launch content for the Liminal Face Stick and Hush; the launch reel drew 2,889 engagements, the brand's highest on an organic post to date.","Wrote and cut a birthday-sale sketch video solo, d'you tea's top post that week; produced employee-generated and shoot content as d'you tea passed 250K+ views.","Tracks weekly reach, engagement and follower growth across 5 brand accounts."]],
+ ["Jun to Sep 2026","Children's Marketing Intern","Penguin Random House India, Gurugram",["Planned go-to-market for 10+ children's titles, aligning editorial, design and authors on shared launch timelines.","Ran influencer strategy for TTBC, a 4-title national campaign for young readers that delivered 200K+ combined views.","Built author and partner collaborations for integrated campaigns, and managed launch creative production."]],
+ ["Mar to Jun 2026","Marketing Intern","RallyGully, New Delhi",["The only person on marketing at 21, owning every funnel, channel and vertical while the brand was scaling.","Ran marketing across Delhi, Gurgaon, Noida, Pune and Jaipur and all four business lines.","Managed 10 Instagram pages; handled creatives, copy, creator outreach, brand tie-ups and paid ads."]],
+ ["Aug 2025 to now","Co-founder","Marketing Masala, Instagram & LinkedIn",["Started a page on marketing insights and Indian brand case studies; 45K views in month one.","Landed barter collaborations with Hibiscus Monkey and d'you."]],
+ ["Apr to Jun 2025","Social Media Intern","Visa2Fly, Gurugram",["Grew Instagram by 10,000+ followers in one month, owning ideation, scripts, filming and edits.","On-camera face of the brand, with videos reaching 120,000+ viewers.","Wrote SEO travel blogs to grow organic traffic."]]
+];
+const lead=[
+ ["2025 to 2026","President","SPIC MACAY, Kalindi Chapter",["Ran the annual fest with 20 volunteers; student participation grew 40%.","10 cultural events across Delhi NCR, 300+ students each, with Padma Shri artists headlining."]],
+ ["2025 to 2026","Vice President","Girl Up Urja, a UN initiative",["Led 60 members across DU and NCR on campaigns on mental health and women's rights."]]
+];
+const edu=[
+ ["2023 to 2026","BSc Physical Science","Kalindi College, University of Delhi",["Computer science, maths, physics and economics."]],
+ ["Shortlisted","McKinsey Forward Learning Program","Leadership, problem solving and digital fluency",[]],
+ ["2025","Content Marketing Certification","HubSpot Academy",[]]
+];
+const skills=["Social media management","Campaign planning","Brand strategy","Influencer marketing","Content creation","On-camera hosting","SEO writing","Canva","Figma","Insights & metrics","Google Workspace"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+
+
+
+const IG='https://www.instagram.com/';
+const brandsData=[
+ {n:"d'you",role:"Social Media Intern",when:"Oct 2026 to now",what:"I work on social for d'you skincare, a 104K-follower brand, and was part of the team that took it into makeup. Its first colour launch, the Liminal Face Stick, went live on Nov 18, 2026 on the new d'you colour page.",stats:["104K followers on d'you skincare","2 product launches","Launch reels past 190K views"],u:IG+"dyou.colour/",items:[
+  {note:1,k:"Invite-only launch account",t:"0 to 5K in 20 days",d:"All organic, at a 50% engagement rate, with 1,900+ early-access sign-ups before the colour launch.",c:"The “d'you want in” account"},
+  {note:1,alt:1,k:"Written and executed solo",t:"The birthday sale sketch",d:"Script to final cut, on my own. d'you tea's top post that week: 2.6K reach, 232 engagements.",c:"Birthday sale, d'you tea"},
+  {img:"dy-4days.jpg",t:"Four days after launch",d:"Nov 22, 2026",num:"85.7K views",u:IG+"reel/DgEoltghOiy/"},
+  {img:"dy-launch.jpg",t:"Launch reel: meet the Liminal Face Stick",d:"Nov 18, 2026",num:"72.2K views",u:IG+"reel/Df6ikNGBk0S/"},
+  {img:"dy-canvas.jpg",t:"Your face is the canvas",d:"Nov 23, 2026",num:"35.1K views",u:IG+"reel/DgHQCW7BIG4/"}]},
+ {n:"RallyGully",role:"Marketing Intern",when:"Mar to Jun 2026",what:"Ran marketing across 5 cities and 10 Instagram pages: venue launches, tournaments, carnivals and community mornings, with creatives, copy, creator outreach and paid ads.",stats:["Top reels 50K to 67K views","500+ at the Commons launch"],u:IG+"rallygully/",items:[
+  {img:"rg-commons.jpg",t:"Welcome to Commons, Noida",d:"May 13, 2026",num:"67.2K views",u:IG+"reel/DYSZyzPTUzu/"},
+  {img:"rg-bubble.jpg",t:"Soap football night at Commons, with a partner",d:"Jun 2, 2026",num:"60.8K views",u:IG+"reel/DZE_604OzTQ/"},
+  {img:"rg-hof.jpg",t:"RallyGully x HOF football tournament",d:"May 12, 2026",num:"55.4K views",u:IG+"reel/DYPlXNCvRZh/"},
+  {img:"rg-dwarka.jpg",t:"New pickleball courts in Dwarka",d:"Jun 4, 2026",num:"52.1K views",u:IG+"reel/DZK7-q1PQEX/"},
+  {img:"rg-pickle.jpg",fit:1,t:"Pickle & Pilates flyer for the Tricity courts launch, with a partner",d:"Jun 5, 2026",u:IG+"p/DZM9i6syKjc/"}]},
+ {n:"Visa2Fly",role:"Social Media Intern",when:"Apr to Jun 2025",what:"I was the on-camera face of the brand. I scripted, shot and edited reels, and the page grew by 10,000+ followers in a month. It passed 1.5 lakh followers on Apr 17, 2025, during my first weeks.",stats:["10K+ followers in a month","120K+ video views"],u:IG+"visa2flyofficial/",items:[
+  {img:"v2f-cannes.jpg",t:"Cannes red carpet reel",d:"May 23, 2025",u:IG+"reel/DKAJduQSCdv/"},
+  {img:"v2f-vienna.jpg",t:"Vienna and Schönbrunn",d:"May 20, 2025",u:IG+"reel/DJ4MmSwyoP6/"},
+  {img:"v2f-turkey.jpg",t:"Turkey season: Cappadocia",d:"Apr 23, 2025",u:IG+"reel/DIyrfaIvExN/"}]}
+];
+document.getElementById('brandsBody').innerHTML=brandsData.map(b=>`<div class="brand rv"><div class="bhead"><div><h3><a href="${esc(b.u)}" target="_blank" rel="noopener">${esc(b.n)}</a></h3><p class="when">${esc(b.role)} · ${esc(b.when)}</p></div><div class="bstats">${b.stats.map(x=>`<span class="pill">${esc(x)}</span>`).join('')}</div><p class="what">${esc(b.what)}</p></div><div class="rail">${b.items.map(i=>i.note?`<div class="reel note${i.alt?' alt':''}"><div class="nt"><span class="k">${esc(i.k)}</span><b>${esc(i.t)}</b><span class="d">${esc(i.d)}</span></div><p><b>${esc(i.c)}</b></p></div>`:`<div class="reel${i.fit?' fit':''}"><a href="${esc(i.u)}" target="_blank" rel="noopener"><img src="img/${esc(i.img)}" alt="${esc(i.t)}" loading="lazy"><span class="go" aria-hidden="true">${arrow}</span>${i.num?`<span class="num">${esc(i.num)}</span>`:''}</a><p><b>${esc(i.t)}</b>${esc(i.d)}</p></div>`).join('')}</div></div>`).join('');
+/* ===== shelf ===== */
+const W2=Object.fromEntries(work.filter(w=>w.img).map(w=>[w.img,w]));
+const BI=n=>brandsData.find(b=>b.n===n).items.filter(i=>i.img).map(i=>({i:i.img,t:i.t,u:i.u}));
+const fromWork=b=>work.filter(w=>w.b===b&&w.img).map(w=>({i:w.img,t:w.t,u:w.u}));
+const PL=[
+ {id:'dy',no:'01',n:"d'you",sb:'Social Media',w:'Oct 2026 to now',role:"Social Media, d'you skincare and d'you colour",st:['104K followers on d\'you skincare','2 product launches','0 to 5K in 20 days'],logo:'logo-dyou.png',
+  items:[
+   {lk:1,k:"d'you skincare \u00b7 104K followers",t:"@dyou.co",u:'https://www.instagram.com/dyou.co/'},
+   {i:'dy-buttier1.jpg',t:"d'you x Butt\u00e9ir, the activewear collab",u:'https://www.instagram.com/share/ERjFt-rc9'},
+   {i:'dy-buttier2.jpg',t:"d'you x Butt\u00e9ir: wellness and skincare chat",u:'https://www.instagram.com/share/HZpiQGvib'},
+   {i:'dy-packaging.jpg',t:'Inbalance toner: the packaging that almost was',u:'https://www.instagram.com/share/GkTiaF6fa'},
+   {lk:1,k:"d'you colour \u00b7 the makeup launch",t:"@dyou.colour",u:'https://www.instagram.com/dyou.colour/'},
+   ...BI("d'you")],
+  art:`<div class="art a-dy"><div class="phero"><div class="wm"><img src="img/logo-dyou.png" alt=""></div><div class="prod"></div></div></div>`},
+ {id:'prh',no:'02',n:'Penguin Random House',sb:"Children's Marketing",w:'Jun to Sep 2026',role:"Children's Marketing, Puffin and Duckbill",st:['10+ titles taken to market','TTBC campaign, 200K+ views'],logo:'logo-penguin.png',
+  items:[{fd:1,t:'Creatives for book launches',kids:[['prh-ttbc','#TurnTheBharatChapter collection'],['prh-sm-bday','Happy Birthday, Sudha Murty'],['prh-sm-session','Sudha Murty school session, Gurugram'],['prh-bbh','An evening with Sudha Murty, Bengaluru'],['prh-chilli','How the Chilli Became Hot'],['prh-onam','Onam giveaway with Mahabelly'],['prh-rjrini','On Air with RJ Rini at Crossword'],['prh-uma','Uma Kapoor vs the Universe talk'],['prh-hookbook','Meet the Hook Book creators'],['prh-stateleague','The State League, release day']].map(([i,t])=>({i:i+'.jpg',t}))},{lock:1}],
+  art:`<div class="art a-prh"><span class="band t"></span><span class="band b"></span><div class="phero"><div class="lgw"><img class="lg" src="img/logo-penguin.png" alt=""></div></div></div>`},
+ {id:'rg',no:'03',n:'RallyGully',sb:'Marketing',w:'Mar to Jun 2026',role:'The only person on marketing at 21, while the brand scaled',st:['Top reels 50K to 67K views','500+ at the Commons launch'],logo:'logo-rallygully.png',
+  items:BI('RallyGully'),
+  art:`<div class="art a-rg"><span class="court"></span><div class="phero"><img class="lg" src="img/logo-rallygully.png" alt=""><span class="ball"></span></div></div>`},
+ {id:'mm',no:'04',n:'Marketing Masala',sb:'Co-founder',w:'Aug 2025 to now',role:'Co-founder, Instagram & LinkedIn',st:['45K views in month one','Reshared by Hibiscus Monkey, Indu, Amama'],logo:'logo-masala.png',
+  items:fromWork('Marketing Masala'),
+  art:`<div class="art a-mm"><div class="phero"><div class="lgw"><img class="lg" src="img/logo-masala.png" alt=""></div></div></div>`},
+ {id:'v2f',no:'05',n:'Visa2Fly',sb:'Social Media',w:'Apr to Jun 2025',role:'Social Media, on-camera host',st:['10K+ followers in a month','120K+ video views'],logo:'logo-visa2fly.png',
+  items:[...fromWork('Visa2Fly'),...BI('Visa2Fly')],
+  art:`<div class="art a-v2f"><div class="phero"><div class="type"><b>VISA</b><b>2</b><b>FLY</b></div><span class="cloud c3"></span><span class="cloud c1"></span><span class="cloud c2"></span><div class="orb2"><svg viewBox="0 0 400 168"><defs><linearGradient id="pw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#ffe3a3"/></linearGradient></defs><path id="v2orb" d="M10 84a190 70 0 1 0 380 0a190 70 0 1 0-380 0" fill="none" stroke="rgba(255,236,190,.55)" stroke-width="1.4" stroke-dasharray="2 7" stroke-linecap="round"/><g class="plane"><g transform="translate(-15 -11)"><path d="M0 0 30 11 9 11Z" fill="url(#pw)"/><path d="M9 11 30 11 4 24Z" fill="#f2c45c"/><path d="M9 11 30 11 12 15Z" fill="#c98a12" opacity=".6"/></g><animateMotion dur="10s" repeatCount="indefinite" rotate="auto"><mpath href="#v2orb"/></animateMotion></g></svg></div><img class="lg" src="img/logo-visa2fly.png" alt=""></div></div>`}
+];
+const shelf=document.getElementById('shelf');
+shelf.innerHTML=PL.map((p,k)=>`<button class="pan p-${p.id}" type="button" data-k="${k}" aria-label="Open ${esc(p.n)}">${p.art}<span class="hd"><span class="tt">${esc(p.n)}</span><span class="sb">${esc(p.sb)}</span></span><span class="ft"><span>${p.items[0]&&p.items[0].fd?p.items.length+' folders':p.items.length+' pieces'}</span><span class="op">Open ↗</span></span></button>`).join('');
+const pans=[...shelf.children];
+const fine=matchMedia('(hover:hover) and (min-width:761px)'),still=matchMedia('(prefers-reduced-motion:reduce)');
+pans.forEach(el=>{
+ el.addEventListener('pointermove',e=>{if(!fine.matches||still.matches)return;const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.setProperty('--ry',(x*9).toFixed(2)+'deg');el.style.setProperty('--rx',(-y*7).toFixed(2)+'deg')});
+ el.addEventListener('pointerleave',()=>{el.style.setProperty('--ry','0deg');el.style.setProperty('--rx','0deg')});
+ el.addEventListener('click',()=>openP(+el.dataset.k,el));
+});
+addEventListener('deviceorientation',e=>{if(fine.matches||still.matches||e.gamma==null)return;const g=Math.max(-20,Math.min(20,e.gamma)),b=Math.max(-20,Math.min(20,(e.beta||45)-45));pans.forEach(el=>{el.style.setProperty('--ry',(g*.35).toFixed(2)+'deg');el.style.setProperty('--rx',(-b*.25).toFixed(2)+'deg')})});
+const stage=document.getElementById('stage'),strip=stage.querySelector('.strip'),lb=document.getElementById('lb');
+let cur=null,from=null;
+const clipTo=r=>{stage.style.setProperty('--ct',r.top+'px');stage.style.setProperty('--cl',r.left+'px');stage.style.setProperty('--cr',(innerWidth-r.right)+'px');stage.style.setProperty('--cb',(innerHeight-r.bottom)+'px');stage.style.setProperty('--cra','22px')};
+const clipFull=()=>{['--ct','--cl','--cr','--cb'].forEach(v=>stage.style.setProperty(v,'0px'));stage.style.setProperty('--cra','0px')};
+const sv=(i,n)=>`--r:${(((i*37)%7)-3)*.9}deg;--d:${(.32+i*.06).toFixed(2)}s;--fx:${(n/2-i)*30}px`;
+function drawStrip(items,back){
+ cur.view=items;const n=items.length+(back?1:0);
+ strip.innerHTML=(back?`<button class="card bk" type="button" style="${sv(0,n)}"><span>&larr;</span>Folders</button>`:'')+items.map((it,j)=>{const i=j+(back?1:0),s=sv(i,n);
+  if(it.lock)return `<div class="card lockc" style="${s}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span class="lk-k">Penguin Random House India</span><span class="lk-t">Launch work</span><span class="lk-n">Details under NDA, happy to walk through in an interview.</span></div>`;
+  if(it.fd){const pk=it.kids.slice(0,3).map(k=>`<img src="img/${esc(k.i)}" alt="">`).join('');
+   return `<button class="card fold" type="button" data-f="${j}" style="${s}"><span class="pf pf-pink"><span class="pb"></span><span class="pk">${pk}</span><span class="pfr"></span></span><span class="pfl">${esc(it.t)}</span><span class="pfc">${it.kids.length} creatives</span></button>`}
+  return it.lk?`<a class="card lkc" href="${esc(it.u)}" target="_blank" rel="noopener" style="${s}"><span class="lk-k">${esc(it.k)}</span><span class="lk-t">${esc(it.t)}</span><span class="lk-o">Open on Instagram ↗</span></a>`:`<button class="card" type="button" data-i="${j}" style="${s}" aria-label="View ${esc(it.t)}"><img src="img/${esc(it.i)}" alt="${esc(it.t)}" loading="eager"></button>`}).join('');
+ strip.scrollLeft=0;
+}
+function openP(k,el){
+ const p=PL[k];cur=p;from=el;
+ stage.className='stage s-'+p.id;
+ stage.querySelector('.sart').innerHTML=p.art;
+ stage.querySelector('.sno').textContent=p.no;
+ stage.querySelector('h3').textContent=p.n;
+ stage.querySelector('.srole').textContent=p.role+' · '+p.w;
+ stage.querySelector('.ss').innerHTML=p.st.map(s=>`<span>${esc(s)}</span>`).join('');
+ const n=p.items.length;
+ drawStrip(p.items);
+ strip.scrollLeft=0;
+ clipTo(el.getBoundingClientRect());
+ stage.setAttribute('aria-hidden','false');
+ stage.classList.add('on');document.body.classList.add('lock');
+ void stage.offsetWidth;
+ requestAnimationFrame(()=>{clipFull();stage.classList.add('open');setTimeout(()=>stage.querySelector('.sclose').focus({preventScroll:true}),400)});
+}
+function closeP(){
+ if(!cur)return;
+ stage.classList.remove('open');
+ setTimeout(()=>{clipTo(from.getBoundingClientRect());stage.classList.remove('on');stage.setAttribute('aria-hidden','true');document.body.classList.remove('lock');from.focus({preventScroll:true});cur=null},still.matches?0:260);
+}
+stage.querySelector('.sclose').onclick=closeP;
+strip.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){strip.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});
+strip.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c||c.classList.contains('lkc'))return;
+ if(c.classList.contains('bk')){drawStrip(cur.items);return}
+ if(c.classList.contains('fold')){const f=cur.view[+c.dataset.f];drawStrip(f.kids,1);return}
+ const it=cur.view[+c.dataset.i];
+ lb.querySelector('img').src='img/'+it.i;lb.querySelector('img').alt=it.t;
+ lb.querySelector('figcaption').innerHTML=`<span>${esc(it.t)}</span>${it.u?`<a href="${esc(it.u)}" target="_blank" rel="noopener">View the post ↗</a>`:''}<button type="button" class="lbx">Close</button>`;
+ lb.classList.add('on');lb.querySelector('.lbx').focus({preventScroll:true})});
+const closeLb=()=>lb.classList.remove('on');
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.closest('.lbx'))closeLb()});
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(lb.classList.contains('on'))closeLb();else closeP()});
+
+
+const rail=document.getElementById('rail');
+rail.innerHTML=shots.map(s=>`<figure class="shot rv" style="margin:0"><a href="img/${esc(s.img)}" target="_blank" rel="noopener"><img src="img/${esc(s.img)}" alt="${esc(s.t)}" loading="lazy"></a><p><b>${esc(s.t)}</b>${esc(s.d)}</p></figure>`).join('');
+document.getElementById('prev').onclick=()=>rail.scrollBy({left:-260,behavior:'smooth'});
+document.getElementById('next').onclick=()=>rail.scrollBy({left:260,behavior:'smooth'});
+
+const dl=(id,rows)=>{document.getElementById(id).innerHTML=rows.map(([d,r,c,li])=>`<div class="row rv"><dt>${esc(d)}</dt><dd>${esc(r)}<small>${esc(c)}</small>${li.length?`<ul>${li.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</dd></div>`).join('')};
+dl('exp',exp);dl('lead',lead);dl('edu',edu);
+document.getElementById('skills').innerHTML=skills.map(s=>`<span class="pill rv">${esc(s)}</span>`).join('');
+
+const words=document.querySelector('.words');
+words.innerHTML=words.textContent.split(' ').map(w=>`<span>${esc(w)} </span>`).join('');
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.closest('.hero')?i*90:0)+'ms';io.observe(el)});
+const wio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){[...words.children].forEach((s,i)=>setTimeout(()=>s.classList.add('in'),i*45));wio.disconnect()}}));
+wio.observe(words);
+
+const clock=document.getElementById('clock');
+const tickC=()=>{try{clock.textContent='New Delhi '+new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit',hour12:true}).format(new Date())}catch(e){}};
+tickC();setInterval(tickC,15000);
+
+const toast=document.getElementById('toast');
+const copy=async()=>{try{await navigator.clipboard.writeText('shatadhasharma@gmail.com');toast.textContent='Email copied';document.getElementById('mailhint').textContent='Copied'}catch(e){toast.textContent='shatadhasharma@gmail.com'}toast.classList.add('on');setTimeout(()=>toast.classList.remove('on'),1800)};
+document.getElementById('wt').onclick=copy;document.getElementById('mail').onclick=copy;
+
+const nav=[...document.querySelectorAll('header nav a')];
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;nav.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-45% 0px -50% 0px'});
+['work','about','experience'].forEach(id=>sio.observe(document.getElementById(id)));
+}
+
+
+{
+const bg=document.getElementById('burger'),mn=document.getElementById('menu');
+const set=o=>{mn.classList.toggle('on',o);bg.setAttribute('aria-expanded',o);mn.setAttribute('aria-hidden',!o)};
+bg.addEventListener('click',e=>{e.stopPropagation();set(!mn.classList.contains('on'))});
+mn.addEventListener('click',e=>{if(e.target.closest('a,button'))set(false)});
+document.getElementById('mwt').addEventListener('click',()=>document.getElementById('wt').click());
+const ft=document.querySelector('footer');const fy=()=>ft.classList.toggle('away',scrollY<innerHeight*.5);fy();addEventListener('scroll',fy,{passive:true});
+document.addEventListener('click',e=>{if(!mn.contains(e.target))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+}
+</script>
+</body>
+</html>
